@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 2,
+ "dataVersion": 3,
  "published": "2026-12-23",
  "general": [
   "pdsa_exercise",
@@ -373,7 +373,7 @@
     "en": "When to walk a Labrador",
     "de": "Wann mit dem Labrador raus"
    },
-   "look": "mixed",
+   "look": "labrador",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -482,7 +482,7 @@
     "en": "When to walk a Golden",
     "de": "Wann mit dem Golden Retriever raus"
    },
-   "look": "mixed",
+   "look": "golden",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -599,7 +599,7 @@
     "en": "When to walk a Shepherd",
     "de": "Wann mit dem Schäferhund raus"
    },
-   "look": "mixed",
+   "look": "shepherd",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -713,7 +713,7 @@
     "en": "When to walk a Dachshund",
     "de": "Wann mit dem Dackel raus"
    },
-   "look": "mixed",
+   "look": "dachshund",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -858,7 +858,7 @@
     "en": "When to walk a Poodle",
     "de": "Wann mit dem Pudel raus"
    },
-   "look": "mixed",
+   "look": "poodle",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -994,7 +994,7 @@
     "en": "When to walk a Beagle",
     "de": "Wann mit dem Beagle raus"
    },
-   "look": "mixed",
+   "look": "beagle",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -1103,7 +1103,7 @@
     "en": "When to walk a Rottweiler",
     "de": "Wann mit dem Rottweiler raus"
    },
-   "look": "mixed",
+   "look": "rottweiler",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -1214,7 +1214,7 @@
     "en": "When to walk a Pointer",
     "de": "Wann mit dem Kurzhaar raus"
    },
-   "look": "mixed",
+   "look": "pointer",
    "version": 1,
    "traits": {
     "dailyMinutes": {
@@ -1318,7 +1318,7 @@
     "en": "When to walk a Bulldog",
     "de": "Wann mit der Bulldogge raus"
    },
-   "look": "mixed",
+   "look": "bulldog",
    "version": 1,
    "traits": {
     "dailyMinutes": {
