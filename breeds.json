@@ -1,0 +1,271 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": 1,
+ "published": "2026-12-23",
+ "general": [
+  "pdsa_exercise",
+  "hall_2020",
+  "hall_2022",
+  "rvc_heat",
+  "pdsa_heat",
+  "rspca_heat",
+  "avma_cold",
+  "petmd_cold",
+  "purdue_cold",
+  "tufts_tacc"
+ ],
+ "sources": {
+  "rkc_frenchie": {
+   "title": "Royal Kennel Club – French Bulldog",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/french-bulldog"
+  },
+  "pdsa_frenchie": {
+   "title": "PDSA – French Bulldog",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/french-bulldog"
+  },
+  "rkc_yorkie": {
+   "title": "Royal Kennel Club – Yorkshire Terrier",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/yorkshire-terrier"
+  },
+  "pdsa_yorkie": {
+   "title": "PDSA – Yorkshire Terrier",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/yorkshire-terrier"
+  },
+  "hall_2020": {
+   "title": "Hall et al. 2020, Scientific Reports – heat-related illness",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7303136"
+  },
+  "hall_2022": {
+   "title": "Hall et al. 2022 – exertional heat illness",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9144152/"
+  },
+  "rvc_heat": {
+   "title": "Royal Veterinary College – heat and flat-faced dogs",
+   "url": "https://www.rvc.ac.uk/Media/Default/VetCompass/BWG%20Heat%20related%20illness%20in%20dogs.pdf"
+  },
+  "frenchie_treadmill": {
+   "title": "Treadmill study of French Bulldogs",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10601647/"
+  },
+  "cambridge_boas": {
+   "title": "University of Cambridge – BOAS",
+   "url": "https://www.cam.ac.uk/research/news/pekingese-shih-tzu-and-staffordshire-bull-terrier-among-twelve-dog-breeds-at-risk-of-serious"
+  },
+  "vetcompass_yorkie": {
+   "title": "VetCompass 2025 – Yorkshire Terriers in the UK",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12344897/"
+  },
+  "cornell_trachea": {
+   "title": "Cornell University – tracheal collapse",
+   "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/tracheal-collapse"
+  },
+  "avma_cold": {
+   "title": "AVMA – cold weather safety",
+   "url": "https://www.avma.org/sites/default/files/resources/ColdWeatherSafety.pdf"
+  },
+  "petmd_cold": {
+   "title": "PetMD – how cold is too cold",
+   "url": "https://www.petmd.com/dog/care/how-cold-too-cold-dog"
+  },
+  "petmd_breeds": {
+   "title": "PetMD – breeds that cannot tolerate cold weather",
+   "url": "https://www.petmd.com/dog/general-health/dog-breeds-that-cant-tolerate-cold-weather"
+  },
+  "tufts_tacc": {
+   "title": "Tufts – TACC weather scale",
+   "url": "https://vermonthumane.org/wp-content/uploads/2016/02/TACC.pdf"
+  },
+  "purdue_cold": {
+   "title": "Purdue University – dogs and temperature",
+   "url": "https://www.extension.purdue.edu/extmedia/va/va-16-w.pdf"
+  },
+  "pdsa_heat": {
+   "title": "PDSA – exercise in hot weather",
+   "url": "https://www.pdsa.org.uk/what-we-do/blog/8-steps-to-safely-exercising-your-dog-in-hot-weather"
+  },
+  "rspca_heat": {
+   "title": "RSPCA – hot walks",
+   "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/hotwalks"
+  },
+  "pdsa_exercise": {
+   "title": "PDSA – how much exercise a dog needs",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/how-much-exercise-does-your-dog-need"
+  }
+ },
+ "breeds": [
+  {
+   "id": "french_bulldog",
+   "names": {
+    "sk": "Francúzsky buldoček",
+    "en": "French Bulldog",
+    "de": "Französische Bulldogge"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť buldočka",
+    "en": "When to walk a Frenchie",
+    "de": "Wann mit der Bulldogge raus"
+   },
+   "look": "frenchie",
+   "version": 1,
+   "verifiedOn": "2026-12-22",
+   "traits": {
+    "dailyMinutes": {
+     "value": 60,
+     "evidence": "source",
+     "sources": [
+      "rkc_frenchie",
+      "pdsa_frenchie"
+     ],
+     "note": "Up to one hour a day, in a few shorter walks"
+    },
+    "coat": {
+     "value": "SHORT",
+     "evidence": "source",
+     "sources": [
+      "rkc_frenchie"
+     ]
+    },
+    "density": {
+     "value": "THIN",
+     "evidence": "source",
+     "sources": [
+      "petmd_breeds"
+     ]
+    },
+    "undercoat": {
+     "value": false,
+     "evidence": "unverified"
+    },
+    "size": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_frenchie"
+     ]
+    },
+    "flatFace": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "hall_2020",
+      "cambridge_boas"
+     ]
+    },
+    "sensitiveTrachea": {
+     "value": false,
+     "evidence": "estimate"
+    },
+    "coldFactor": {
+     "value": 1.0,
+     "evidence": "estimate"
+    },
+    "heatFactor": {
+     "value": 1.0,
+     "evidence": "estimate"
+    },
+    "seniorFromYears": {
+     "value": 8,
+     "evidence": "estimate"
+    }
+   },
+   "sources": [
+    "rkc_frenchie",
+    "pdsa_frenchie",
+    "hall_2020",
+    "frenchie_treadmill",
+    "rvc_heat",
+    "cambridge_boas",
+    "petmd_breeds"
+   ]
+  },
+  {
+   "id": "yorkshire_terrier",
+   "aliases": [
+    "yorkshire_terrier_small",
+    "yorkshire_terrier_choco_merle"
+   ],
+   "names": {
+    "sk": "Jorkšírsky teriér",
+    "en": "Yorkshire Terrier",
+    "de": "Yorkshire Terrier"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť jorkšíra",
+    "en": "When to walk a Yorkie",
+    "de": "Wann mit dem Yorkie raus"
+   },
+   "look": "yorkie",
+   "version": 1,
+   "verifiedOn": "2026-12-23",
+   "traits": {
+    "dailyMinutes": {
+     "value": 30,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_yorkie",
+      "pdsa_yorkie"
+     ],
+     "note": "Up to 30 min (RKC), 30 to 40 min (PDSA); the value all sources agree on"
+    },
+    "coat": {
+     "value": "LONG",
+     "evidence": "source",
+     "sources": [
+      "rkc_yorkie"
+     ]
+    },
+    "density": {
+     "value": "THIN",
+     "evidence": "unverified"
+    },
+    "undercoat": {
+     "value": false,
+     "evidence": "unverified"
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_yorkie",
+      "vetcompass_yorkie"
+     ]
+    },
+    "flatFace": {
+     "value": false,
+     "evidence": "chosen",
+     "sources": [
+      "hall_2020"
+     ],
+     "note": "Heat risk not raised in the study; one charity calls the breed flat-faced"
+    },
+    "sensitiveTrachea": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "cornell_trachea",
+      "vetcompass_yorkie"
+     ]
+    },
+    "coldFactor": {
+     "value": 1.1,
+     "evidence": "estimate"
+    },
+    "heatFactor": {
+     "value": 0.8,
+     "evidence": "estimate"
+    },
+    "seniorFromYears": {
+     "value": 10,
+     "evidence": "estimate"
+    }
+   },
+   "sources": [
+    "rkc_yorkie",
+    "pdsa_yorkie",
+    "hall_2020",
+    "vetcompass_yorkie",
+    "cornell_trachea"
+   ]
+  }
+ ]
+}
