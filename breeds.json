@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 6,
+ "dataVersion": 7,
  "published": "2026-12-24",
  "general": [
   "pdsa_exercise",
@@ -401,6 +401,14 @@
   "pdsa_siberian_husky": {
    "title": "PDSA – Siberian Husky",
    "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/siberian-husky"
+  },
+  "hall_exertional_2020": {
+   "title": "Hall et al. 2020, Animals – exertional heat-related illness",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459873/"
+  },
+  "beard_2024": {
+   "title": "Beard et al. 2024, Veterinary Record – heat-related illness in UK emergency care",
+   "url": "https://rvc-repository.worktribe.com/OutputFile/1775849"
   }
  },
  "breeds": [
@@ -1447,7 +1455,7 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "bulldog",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1513,9 +1521,14 @@
      "note": "No validated breed-specific numerical coefficient established."
     },
     "heatFactor": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+     "value": 1.2,
+     "evidence": "estimate",
+     "sources": [
+      "hall_2020",
+      "hall_exertional_2020",
+      "beard_2024"
+     ],
+     "note": "Direction from three studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it."
     },
     "seniorFromYears": {
      "value": null,
@@ -1543,9 +1556,12 @@
     "rkc_bulldog",
     "pdsa_bulldog",
     "cambridge_boas_general",
-    "rvc_heat_risk_review"
+    "rvc_heat_risk_review",
+    "hall_2020",
+    "hall_exertional_2020",
+    "beard_2024"
    ],
-   "verifiedOn": "2026-12-23"
+   "verifiedOn": "2026-12-24"
   },
   {
    "id": "yorkshire_terrier",
