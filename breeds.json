@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 7,
+ "dataVersion": 8,
  "published": "2026-12-24",
  "general": [
   "pdsa_exercise",
@@ -405,10 +405,6 @@
   "hall_exertional_2020": {
    "title": "Hall et al. 2020, Animals – exertional heat-related illness",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459873/"
-  },
-  "beard_2024": {
-   "title": "Beard et al. 2024, Veterinary Record – heat-related illness in UK emergency care",
-   "url": "https://rvc-repository.worktribe.com/OutputFile/1775849"
   }
  },
  "breeds": [
@@ -425,8 +421,8 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "frenchie",
-   "version": 1,
-   "verifiedOn": "2026-12-22",
+   "version": 2,
+   "verifiedOn": "2026-12-24",
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -452,14 +448,15 @@
      ]
     },
     "undercoat": {
-     "value": false,
+     "value": null,
      "evidence": "unverified"
     },
     "size": {
-     "value": "MEDIUM",
+     "value": "SMALL",
      "evidence": "source",
      "sources": [
-      "rkc_frenchie"
+      "rkc_frenchie",
+      "pdsa_frenchie"
      ]
     },
     "flatFace": {
@@ -510,7 +507,7 @@
     "de": "Wann mit dem Labrador raus"
    },
    "look": "labrador",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -562,9 +559,9 @@
      "value": false,
      "evidence": "source",
      "sources": [
-      "rvc_heat_risk_review"
+      "rkc_standard_labrador_retriever"
      ],
-     "note": "RVC identifies Labradors as mesocephalic. Does not establish low individual heat risk."
+     "note": "Breed standard: \"Jaws of medium length\". Does not establish low individual heat risk."
     },
     "sensitiveTrachea": {
      "value": null,
@@ -604,7 +601,7 @@
     "rkc_standard_labrador_retriever",
     "rvc_heat_risk_review"
    ],
-   "verifiedOn": "2026-12-23"
+   "verifiedOn": "2026-12-24"
   },
   {
    "id": "golden_retriever",
@@ -1131,7 +1128,7 @@
     "de": "Wann mit dem Beagle raus"
    },
    "look": "beagle",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1176,11 +1173,13 @@
      "note": "No sufficiently specific evidence; not a negative finding."
     },
     "size": {
-     "value": "SMALL",
-     "evidence": "source",
+     "value": null,
+     "evidence": "unverified",
      "sources": [
-      "rkc_beagle"
-     ]
+      "rkc_beagle",
+      "pdsa_beagle"
+     ],
+     "note": "Sources differ: small (RKC), medium (PDSA)."
     },
     "flatFace": {
      "value": null,
@@ -1225,7 +1224,7 @@
     "pdsa_beagle",
     "rkc_standard_beagle"
    ],
-   "verifiedOn": "2026-12-23"
+   "verifiedOn": "2026-12-24"
   },
   {
    "id": "rottweiler",
@@ -1455,7 +1454,7 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "bulldog",
-   "version": 2,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1525,10 +1524,9 @@
      "evidence": "estimate",
      "sources": [
       "hall_2020",
-      "hall_exertional_2020",
-      "beard_2024"
+      "hall_exertional_2020"
      ],
-     "note": "Direction from three studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it."
+     "note": "Direction from two studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it."
     },
     "seniorFromYears": {
      "value": null,
@@ -1558,8 +1556,7 @@
     "cambridge_boas_general",
     "rvc_heat_risk_review",
     "hall_2020",
-    "hall_exertional_2020",
-    "beard_2024"
+    "hall_exertional_2020"
    ],
    "verifiedOn": "2026-12-24"
   },
@@ -1580,8 +1577,8 @@
     "de": "Wann mit dem Yorkie raus"
    },
    "look": "yorkie",
-   "version": 1,
-   "verifiedOn": "2026-12-23",
+   "version": 2,
+   "verifiedOn": "2026-12-24",
    "traits": {
     "dailyMinutes": {
      "value": 30,
@@ -1600,11 +1597,11 @@
      ]
     },
     "density": {
-     "value": "THIN",
+     "value": null,
      "evidence": "unverified"
     },
     "undercoat": {
-     "value": false,
+     "value": null,
      "evidence": "unverified"
     },
     "size": {
@@ -1761,7 +1758,7 @@
     "de": "Wann mit dem Chihuahua raus"
    },
    "look": "chihuahua",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 30,
@@ -1817,9 +1814,12 @@
      ]
     },
     "coldFactor": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "No validated breed-specific numerical coefficient established."
+     "value": 1.1,
+     "evidence": "estimate",
+     "sources": [
+      "petmd_breeds"
+     ],
+     "note": "PetMD lists the breed among those that cannot tolerate cold: small, loses body heat rapidly. The number is ours, the same as for the Yorkshire Terrier."
     },
     "heatFactor": {
      "value": null,
@@ -1837,7 +1837,8 @@
     "rkc_chihuahua_long",
     "pdsa_chihuahua",
     "boas_fourteen_breeds",
-    "vca_trachea"
+    "vca_trachea",
+    "petmd_breeds"
    ],
    "verifiedOn": "2026-12-24"
   },
