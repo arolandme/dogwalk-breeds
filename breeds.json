@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 5,
+ "dataVersion": 6,
  "published": "2026-12-24",
  "general": [
   "pdsa_exercise",
@@ -67,7 +67,7 @@
     "id": "yorkshire_terrier"
    }
   ],
-  "scope": "Top 10 in the AKC US 2025 registration ranking, plus Yorkshire Terrier (rank 13) and seven breeds added on request: Maltese, Chihuahua, Shih Tzu, Akita Inu, Whippet, Staffordshire Bull Terrier, Jack Russell Terrier. Not a Slovak or global ranking."
+  "scope": "Top 10 in the AKC US 2025 registration ranking, plus Yorkshire Terrier (rank 13) and ten breeds added on request: Maltese, Chihuahua, Shih Tzu, Akita Inu, Whippet, Staffordshire Bull Terrier, Jack Russell Terrier, Pug, Boxer, Siberian Husky. Not a Slovak or global ranking."
  },
  "sources": {
   "rkc_frenchie": {
@@ -365,6 +365,42 @@
   "pdsa_jack_russell_terrier": {
    "title": "PDSA – Jack Russell Terrier",
    "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/jack-russell-terrier"
+  },
+  "rkc_pug": {
+   "title": "Royal Kennel Club – Pug",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pug/"
+  },
+  "rkc_standard_pug": {
+   "title": "Royal Kennel Club – Breed standard: Pug",
+   "url": "https://www.royalkennelclub.com/breed-standards/toy/pug/"
+  },
+  "pdsa_pug": {
+   "title": "PDSA – Pug",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/pug"
+  },
+  "rkc_boxer": {
+   "title": "Royal Kennel Club – Boxer",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/boxer/"
+  },
+  "rkc_standard_boxer": {
+   "title": "Royal Kennel Club – Breed standard: Boxer",
+   "url": "https://www.royalkennelclub.com/breed-standards/working/boxer/"
+  },
+  "pdsa_boxer": {
+   "title": "PDSA – Boxer",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/boxer"
+  },
+  "rkc_siberian_husky": {
+   "title": "Royal Kennel Club – Siberian Husky",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/siberian-husky/"
+  },
+  "rkc_standard_siberian_husky": {
+   "title": "Royal Kennel Club – Breed standard: Siberian Husky",
+   "url": "https://www.royalkennelclub.com/breed-standards/working/siberian-husky/"
+  },
+  "pdsa_siberian_husky": {
+   "title": "PDSA – Siberian Husky",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/siberian-husky"
   }
  },
  "breeds": [
@@ -1898,7 +1934,7 @@
     "de": "Wann mit dem Akita raus"
    },
    "look": "akita",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -1949,9 +1985,13 @@
      "note": "No breed-specific flag established; rely on symptom/diagnosis input."
     },
     "coldFactor": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "No validated breed-specific numerical coefficient established."
+     "value": 0.7,
+     "evidence": "estimate",
+     "sources": [
+      "rkc_standard_akita_inu",
+      "purdue_cold"
+     ],
+     "note": "Soft and dense undercoat (RKC); thick coats reduce the loss of heat (Purdue). No source gives a number for the breed, so this careful one is ours."
     },
     "heatFactor": {
      "value": null,
@@ -1966,7 +2006,8 @@
    },
    "sources": [
     "rkc_akita_inu",
-    "rkc_standard_akita_inu"
+    "rkc_standard_akita_inu",
+    "purdue_cold"
    ],
    "verifiedOn": "2026-12-24"
   },
@@ -2251,6 +2292,291 @@
     "rkc_jack_russell_terrier",
     "rkc_standard_jack_russell_terrier",
     "pdsa_jack_russell_terrier"
+   ],
+   "verifiedOn": "2026-12-24"
+  },
+  {
+   "id": "pug",
+   "names": {
+    "sk": "Mopslík",
+    "en": "Pug",
+    "de": "Mops"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť mopslíka",
+    "en": "When to walk a Pug",
+    "de": "Wann mit dem Mops raus"
+   },
+   "look": "pug",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 45,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_pug",
+      "pdsa_pug"
+     ],
+     "note": "Up to 60 min (RKC); PDSA: less than 1 hour in the table, up to an hour in the text, in short walks. A value inside all of them."
+    },
+    "coat": {
+     "value": "SHORT",
+     "evidence": "source",
+     "sources": [
+      "rkc_pug",
+      "pdsa_pug"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_pug"
+     ],
+     "note": "Breed standard describes the coat in words; no validated thermal density established."
+    },
+    "undercoat": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_pug"
+     ],
+     "note": "The breed standard does not mention an undercoat; that is not a negative finding."
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_pug",
+      "pdsa_pug"
+     ]
+    },
+    "flatFace": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "pdsa_pug"
+     ],
+     "note": "PDSA: a severely flat-faced breed with a higher risk of heatstroke."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No breed-specific flag established; rely on symptom/diagnosis input."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No validated breed-specific numerical coefficient established."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_pug",
+    "rkc_standard_pug",
+    "pdsa_pug"
+   ],
+   "verifiedOn": "2026-12-24"
+  },
+  {
+   "id": "boxer",
+   "names": {
+    "sk": "Boxer",
+    "en": "Boxer",
+    "de": "Boxer"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť boxera",
+    "en": "When to walk a Boxer",
+    "de": "Wann mit dem Boxer raus"
+   },
+   "look": "boxer",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 120,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_boxer",
+      "pdsa_boxer"
+     ],
+     "note": "More than 2 hours (RKC), minimum 2 hours (PDSA). The lower border both share."
+    },
+    "coat": {
+     "value": "SHORT",
+     "evidence": "source",
+     "sources": [
+      "rkc_boxer",
+      "pdsa_boxer"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_boxer"
+     ],
+     "note": "Breed standard describes the coat in words; no validated thermal density established."
+    },
+    "undercoat": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_boxer"
+     ],
+     "note": "The breed standard does not mention an undercoat; that is not a negative finding."
+    },
+    "size": {
+     "value": "LARGE",
+     "evidence": "source",
+     "sources": [
+      "rkc_boxer",
+      "pdsa_boxer"
+     ]
+    },
+    "flatFace": {
+     "value": true,
+     "evidence": "chosen",
+     "sources": [
+      "pdsa_boxer",
+      "boas_fourteen_breeds"
+     ],
+     "note": "PDSA: BOAS can cause severe breathing problems in Boxers with shorter faces; mild risk as a breed in the Cambridge study. The careful reading."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No breed-specific flag established; rely on symptom/diagnosis input."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No validated breed-specific numerical coefficient established."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_boxer",
+    "rkc_standard_boxer",
+    "pdsa_boxer",
+    "boas_fourteen_breeds"
+   ],
+   "verifiedOn": "2026-12-24"
+  },
+  {
+   "id": "siberian_husky",
+   "names": {
+    "sk": "Sibírsky husky",
+    "en": "Siberian Husky",
+    "de": "Siberian Husky"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť huskyho",
+    "en": "When to walk a Husky",
+    "de": "Wann mit dem Husky raus"
+   },
+   "look": "husky",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 120,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_siberian_husky",
+      "pdsa_siberian_husky"
+     ],
+     "note": "More than 2 hours (RKC), minimum 2 hours (PDSA). The lower border both share."
+    },
+    "coat": {
+     "value": "MEDIUM",
+     "evidence": "chosen",
+     "sources": [
+      "rkc_standard_siberian_husky"
+     ],
+     "note": "The standard says medium in length; the catalogue pages of RKC and PDSA say short."
+    },
+    "density": {
+     "value": "THICK",
+     "evidence": "source",
+     "sources": [
+      "pdsa_siberian_husky",
+      "petmd_cold"
+     ]
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_siberian_husky"
+     ],
+     "note": "Soft and dense undercoat."
+    },
+    "size": {
+     "value": "LARGE",
+     "evidence": "chosen",
+     "sources": [
+      "rkc_siberian_husky",
+      "pdsa_siberian_husky"
+     ],
+     "note": "Medium to large (RKC), large (PDSA)."
+    },
+    "flatFace": {
+     "value": false,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_siberian_husky"
+     ],
+     "note": "The standard describes a finely chiselled, fox-like head."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No breed-specific flag established; rely on symptom/diagnosis input."
+    },
+    "coldFactor": {
+     "value": 0.5,
+     "evidence": "estimate",
+     "sources": [
+      "petmd_cold",
+      "purdue_cold"
+     ],
+     "note": "PetMD names the breed among the most cold-tolerant; Purdue gives it a critical temperature below 0 °C against about 15 °C in some short-haired dogs. The number is our careful estimate."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_siberian_husky",
+    "rkc_standard_siberian_husky",
+    "pdsa_siberian_husky",
+    "petmd_cold",
+    "purdue_cold"
    ],
    "verifiedOn": "2026-12-24"
   }
