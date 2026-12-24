@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": 3,
- "published": "2026-12-23",
+ "dataVersion": 4,
+ "published": "2026-12-24",
  "general": [
   "pdsa_exercise",
   "hall_2020",
@@ -67,7 +67,7 @@
     "id": "yorkshire_terrier"
    }
   ],
-  "scope": "Top 10 in the AKC US 2025 registration ranking, plus existing Yorkshire Terrier (rank 13). Not a Slovak or global ranking."
+  "scope": "Top 10 in the AKC US 2025 registration ranking, plus Yorkshire Terrier (rank 13) and four breeds added on request: Maltese, Chihuahua, Shih Tzu, Akita Inu. Not a Slovak or global ranking."
  },
  "sources": {
   "rkc_frenchie": {
@@ -273,6 +273,62 @@
   "rvc_heat_risk_review": {
    "title": "Royal Veterinary College VetCompass – Heat-related illness in dogs",
    "url": "https://www.rvc.ac.uk/Media/Default/VetCompass/Documents/pet-gazette-heatstroke-in-dogs.pdf"
+  },
+  "rkc_maltese": {
+   "title": "Royal Kennel Club – Maltese",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/maltese/"
+  },
+  "rkc_standard_maltese": {
+   "title": "Royal Kennel Club – Breed standard: Maltese",
+   "url": "https://www.royalkennelclub.com/breed-standards/toy/maltese/"
+  },
+  "pdsa_maltese": {
+   "title": "PDSA – Maltese",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/maltese"
+  },
+  "rkc_chihuahua_smooth": {
+   "title": "Royal Kennel Club – Chihuahua (Smooth Coat)",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-smooth-coat/"
+  },
+  "rkc_chihuahua_long": {
+   "title": "Royal Kennel Club – Chihuahua (Long Coat)",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-long-coat/"
+  },
+  "pdsa_chihuahua": {
+   "title": "PDSA – Chihuahua",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/chihuahua"
+  },
+  "rkc_shih_tzu": {
+   "title": "Royal Kennel Club – Shih Tzu",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/shih-tzu/"
+  },
+  "rkc_standard_shih_tzu": {
+   "title": "Royal Kennel Club – Breed standard: Shih Tzu",
+   "url": "https://www.royalkennelclub.com/breed-standards/utility/shih-tzu/"
+  },
+  "pdsa_shih_tzu": {
+   "title": "PDSA – Shih Tzu",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/shih-tzu"
+  },
+  "rkc_akita_inu": {
+   "title": "Royal Kennel Club – Japanese Akita Inu",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-akita-inu/"
+  },
+  "rkc_standard_akita_inu": {
+   "title": "Royal Kennel Club – Breed standard: Japanese Akita Inu",
+   "url": "https://www.royalkennelclub.com/breed-standards/utility/japanese-akita-inu/"
+  },
+  "boas_fourteen_breeds": {
+   "title": "University of Cambridge – BOAS across fourteen brachycephalic dog breeds",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915975/"
+  },
+  "vca_trachea": {
+   "title": "VCA Animal Hospitals – Tracheal collapse in dogs",
+   "url": "https://vcahospitals.com/know-your-pet/tracheal-collapse-in-dogs"
+  },
+  "kim_trachea_2024": {
+   "title": "Kim et al. 2024, Frontiers in Veterinary Science – tracheal collapse in small-breed dogs",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11349713/"
   }
  },
  "breeds": [
@@ -1507,6 +1563,376 @@
     "vetcompass_yorkie",
     "cornell_trachea"
    ]
+  },
+  {
+   "id": "maltese",
+   "names": {
+    "sk": "Maltézsky psík",
+    "en": "Maltese",
+    "de": "Malteser"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť maltezáka",
+    "en": "When to walk a Maltese",
+    "de": "Wann mit dem Malteser raus"
+   },
+   "look": "maltese",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 30,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_maltese",
+      "pdsa_maltese"
+     ],
+     "note": "Up to 30 min (RKC); PDSA: minimum 30 min in the table, up to half an hour in the text. The value both share."
+    },
+    "coat": {
+     "value": "LONG",
+     "evidence": "source",
+     "sources": [
+      "rkc_maltese",
+      "pdsa_maltese"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_maltese"
+     ],
+     "note": "Breed standard describes the coat in words; no validated thermal density established."
+    },
+    "undercoat": {
+     "value": false,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_maltese"
+     ],
+     "note": "The breed standard wants no woolly undercoat."
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_maltese"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "boas_fourteen_breeds"
+     ],
+     "note": "31 of 32 dogs in the Cambridge study showed no signs of BOAS, but the authors call the evidence limited. The owner fills in the breathing."
+    },
+    "sensitiveTrachea": {
+     "value": true,
+     "evidence": "chosen",
+     "sources": [
+      "kim_trachea_2024"
+     ],
+     "note": "Largest group in a study of small dogs with tracheal collapse (34 of 110); that is not a proven predisposition. Only leads to the tip about a harness and to the question about a cough."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No validated breed-specific numerical coefficient established."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_maltese",
+    "rkc_standard_maltese",
+    "pdsa_maltese",
+    "boas_fourteen_breeds",
+    "kim_trachea_2024"
+   ],
+   "verifiedOn": "2026-12-24"
+  },
+  {
+   "id": "chihuahua",
+   "names": {
+    "sk": "Čivava",
+    "en": "Chihuahua",
+    "de": "Chihuahua"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť čivavu",
+    "en": "When to walk a Chihuahua",
+    "de": "Wann mit dem Chihuahua raus"
+   },
+   "look": "chihuahua",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 30,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_chihuahua_smooth",
+      "rkc_chihuahua_long",
+      "pdsa_chihuahua"
+     ],
+     "note": "Up to 30 min for both coats (RKC); minimum 30 min in two shorter walks (PDSA). The value all share."
+    },
+    "coat": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_chihuahua_smooth",
+      "rkc_chihuahua_long"
+     ],
+     "note": "Smooth and long coat; use the actual dog's coat."
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Breed standard describes the coat in words; no validated thermal density established."
+    },
+    "undercoat": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Differs between dogs; the standard does not decide it."
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_chihuahua_smooth",
+      "rkc_chihuahua_long"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "boas_fourteen_breeds"
+     ],
+     "note": "Cambridge puts the breed in the group with a mild risk of BOAS. It differs from dog to dog; the owner fills in the breathing."
+    },
+    "sensitiveTrachea": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "pdsa_chihuahua",
+      "vca_trachea"
+     ]
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No validated breed-specific numerical coefficient established."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_chihuahua_smooth",
+    "rkc_chihuahua_long",
+    "pdsa_chihuahua",
+    "boas_fourteen_breeds",
+    "vca_trachea"
+   ],
+   "verifiedOn": "2026-12-24"
+  },
+  {
+   "id": "shih_tzu",
+   "names": {
+    "sk": "Shih-tzu",
+    "en": "Shih Tzu",
+    "de": "Shih Tzu"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť shih-tzu",
+    "en": "When to walk a Shih Tzu",
+    "de": "Wann mit dem Shih Tzu raus"
+   },
+   "look": "shih_tzu",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 60,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_shih_tzu",
+      "pdsa_shih_tzu"
+     ],
+     "note": "Up to 60 min (RKC), minimum 60 min split into short walks (PDSA). The value both share."
+    },
+    "coat": {
+     "value": "LONG",
+     "evidence": "source",
+     "sources": [
+      "rkc_shih_tzu",
+      "pdsa_shih_tzu"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_shih_tzu"
+     ],
+     "note": "Breed standard describes the coat in words; no validated thermal density established."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_shih_tzu",
+      "pdsa_shih_tzu"
+     ]
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_shih_tzu"
+     ]
+    },
+    "flatFace": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "boas_fourteen_breeds",
+      "pdsa_shih_tzu"
+     ],
+     "note": "Moderate risk of BOAS in the Cambridge study; PDSA lists BOAS because of the shorter face."
+    },
+    "sensitiveTrachea": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "vca_trachea"
+     ]
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No validated breed-specific numerical coefficient established."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_shih_tzu",
+    "rkc_standard_shih_tzu",
+    "pdsa_shih_tzu",
+    "boas_fourteen_breeds",
+    "vca_trachea"
+   ],
+   "verifiedOn": "2026-12-24"
+  },
+  {
+   "id": "akita_inu",
+   "names": {
+    "sk": "Akita inu",
+    "en": "Akita Inu",
+    "de": "Akita Inu"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť akitu",
+    "en": "When to walk an Akita",
+    "de": "Wann mit dem Akita raus"
+   },
+   "look": "akita",
+   "version": 1,
+   "traits": {
+    "dailyMinutes": {
+     "value": 120,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_akita_inu"
+     ],
+     "note": "The lower border of \"more than 2 hours\" (RKC). The page of PDSA is about the American Akita, another breed, so it is not used."
+    },
+    "coat": {
+     "value": "SHORT",
+     "evidence": "source",
+     "sources": [
+      "rkc_akita_inu"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_akita_inu"
+     ],
+     "note": "Breed standard describes the coat in words; no validated thermal density established."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_akita_inu"
+     ],
+     "note": "Soft and dense undercoat."
+    },
+    "size": {
+     "value": "LARGE",
+     "evidence": "source",
+     "sources": [
+      "rkc_akita_inu"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Head shape/risk not established for this record; use actual dog profile rather than assuming normal breathing."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No breed-specific flag established; rely on symptom/diagnosis input."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No validated breed-specific numerical coefficient established."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "Age and health should be individualized; no verified age boundary selected."
+    }
+   },
+   "sources": [
+    "rkc_akita_inu",
+    "rkc_standard_akita_inu"
+   ],
+   "verifiedOn": "2026-12-24"
   }
  ]
 }
