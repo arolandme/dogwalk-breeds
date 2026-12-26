@@ -29,7 +29,7 @@ Jeder Dienst, mit dem sich das Handy verbindet, sieht deine IP-Adresse. Die Verb
 | [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Einmal pro Woche werden neuere Rassedaten heruntergeladen. Über dich oder deinen Hund wird nichts gesendet. |
 | [Google Forms](https://policies.google.com/privacy) | Eine Idee, die du selbst schreibst und abschickst, ihre Art und die Version der App. Deine E-Mail nur, wenn du sie einträgst. |
 
-Eine Sicherung, einen Export oder ein Bild vom Spaziergang gibt die App nur dorthin, wohin du sie schickst, zum Beispiel an Google Drive. Das Bild zum Teilen zeigt nur die Form der Strecke, ohne Straßen. Die Strecke im Umkreis von 200 Metern um Start und Ende des Spaziergangs fehlt. Das kannst du in den Einstellungen ausschalten, dann zeigt das Bild die ganze Strecke. In der Sicherung und in der GPX-Datei ist die ganze Strecke.
+Eine Sicherung, einen Export, ein Bild oder eine Karte vom Spaziergang gibt die App nur dorthin, wohin du sie schickst, zum Beispiel an Google Drive. Das Bild zum Teilen zeigt nur die Form der Strecke, ohne Straßen. Die Karte zum Teilen ist ein Link zu Google Maps mit höchstens 11 genauen Orten der Strecke. Wer den Link bekommt, sieht sie, und auch Google, wenn ihn jemand öffnet. Auf Bild und Karte fehlt die Strecke im Umkreis von 200 Metern um Start und Ende des Spaziergangs. Das kannst du in den Einstellungen ausschalten, dann wird die ganze Strecke geteilt. In der Sicherung und in der GPX-Datei ist die ganze Strecke.
 
 Ich verkaufe deine Daten nicht und gebe sie niemandem für Werbung.
 
