@@ -1,0 +1,1755 @@
+{
+  "researchSchemaVersion": 1,
+  "relatesToDataVersion": 11,
+  "checkedOn": "2026-12-26",
+  "status": "research_only_not_runtime_data",
+  "scope": "Mia Walk / Ideme von, not Mia Health",
+  "interpretation": [
+    "No odds ratio, BOAS group, cold indicator or case count is validated as a safe walking temperature, duration or multiplier.",
+    "A missing or non-significant association must not be interpreted as low clinical risk or permission for more exercise.",
+    "Both Hall studies use overlapping UK VetCompass cohorts; do not combine or treat as independent replications.",
+    "Cold indicators are qualitative inference from existing draft traits and veterinary general guidance; actual coat, age, health, wind, wetness and acclimation matter.",
+    "BOAS and tracheal collapse are distinct; neither is identical to flatFace.",
+    "The clinical case series lacks breed-specific denominators; counts are not breed prevalence or relative risk."
+  ],
+  "studies": {
+    "generalHri": {
+      "source": "hall_2020",
+      "table": 2,
+      "population": "UK primary veterinary care in 2016",
+      "referenceBreed": "labrador_retriever"
+    },
+    "exertionalHri": {
+      "source": "hall_exertional_2020",
+      "table": 3,
+      "population": "UK VetCompass 2016 denominator cohort, first HRI event with known trigger",
+      "referenceBreed": "labrador_retriever"
+    },
+    "cold": {
+      "sources": [
+        "efsa_thermal_2023",
+        "cornell_winter"
+      ],
+      "finding": "EFSA did not find evidence for a universal adult breeding dog thermoneutral zone of 10–26 °C; housing research does not establish outdoor walking limits. Cornell gives qualitative indicators."
+    },
+    "boas": {
+      "source": "boas_fourteen_breeds",
+      "n": 898,
+      "study": "14 breeds; 3 high-risk comparators from previous study"
+    },
+    "trachea": {
+      "source": "kim_trachea_2024",
+      "n": 110,
+      "study": "Case series only."
+    }
+  },
+  "sources": {
+    "hall_2020": {
+      "title": "Hall et al. 2020, Scientific Reports – heat-related illness",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7303136"
+    },
+    "hall_exertional_2020": {
+      "title": "Hall et al. 2020, Animals – exertional heat-related illness",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459873/"
+    },
+    "cornell_trachea": {
+      "title": "Cornell University – tracheal collapse",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/tracheal-collapse"
+    },
+    "vca_trachea": {
+      "title": "VCA Animal Hospitals – Tracheal collapse in dogs",
+      "url": "https://vcahospitals.com/know-your-pet/tracheal-collapse-in-dogs"
+    },
+    "boas_fourteen_breeds": {
+      "title": "University of Cambridge – BOAS across fourteen brachycephalic dog breeds",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915975/"
+    },
+    "kim_trachea_2024": {
+      "title": "Kim et al. 2024, Frontiers in Veterinary Science – tracheal collapse in small-breed dogs",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11349713/"
+    },
+    "efsa_thermal_2023": {
+      "title": "EFSA 2023 – Scientific and technical assistance on welfare aspects related to housing and health of cats and dogs in commercial breeding establishments",
+      "url": "https://doi.org/10.2903/j.efsa.2023.8213",
+      "section": "Table 9 and thermoregulation discussion",
+      "type": "scientific review"
+    },
+    "cornell_winter": {
+      "title": "Cornell University College of Veterinary Medicine – Winter safety tips",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/winter-safety-tips",
+      "type": "veterinary university guidance"
+    },
+    "tvp_tracheal_collapse": {
+      "title": "Today's Veterinary Practice – Tracheal Collapse",
+      "url": "https://todaysveterinarypractice.com/respiratory-medicine/tracheal-collapse",
+      "type": "clinical review"
+    },
+    "tvp_breed_respiratory": {
+      "title": "Today's Veterinary Practice – Breed-Specific Respiratory Disease In Dogs: From Bulldogs To Terriers",
+      "url": "https://todaysveterinarypractice.com/respiratory-medicine/breed-specific-respiratory-disease-dogs-bulldogs-terriers/",
+      "type": "clinical review"
+    },
+    "rkc_frenchie": {
+      "title": "Royal Kennel Club – French Bulldog",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/french-bulldog"
+    },
+    "pdsa_frenchie": {
+      "title": "PDSA – French Bulldog",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/french-bulldog"
+    },
+    "petmd_breeds": {
+      "title": "PetMD – breeds that cannot tolerate cold weather",
+      "url": "https://www.petmd.com/dog/general-health/dog-breeds-that-cant-tolerate-cold-weather"
+    },
+    "rkc_labrador_retriever": {
+      "title": "Retriever (Labrador) | Breeds A to Z | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/retriever-labrador/"
+    },
+    "rkc_standard_labrador_retriever": {
+      "title": "Retriever (Labrador) | Breed Standards | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/breed-standards/gundog/retriever-labrador/"
+    },
+    "rkc_standard_golden_retriever": {
+      "title": "Retriever (Golden) | Breed Standards | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/breed-standards/gundog/retriever-golden/"
+    },
+    "rkc_standard_german_shepherd_dog": {
+      "title": "German Shepherd Dog | Breed Standards | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/breed-standards/pastoral/german-shepherd-dog/"
+    },
+    "rkc_beagle": {
+      "title": "Beagle | Breeds A to Z | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/beagle"
+    },
+    "rkc_german_shorthaired_pointer": {
+      "title": "German Shorthaired Pointer | Breeds A to Z | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/german-shorthaired-pointer/"
+    },
+    "rkc_bulldog": {
+      "title": "Bulldog | Breeds A to Z | The Kennel Club",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/bulldog"
+    },
+    "rkc_yorkie": {
+      "title": "Royal Kennel Club – Yorkshire Terrier",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/yorkshire-terrier"
+    },
+    "vetcompass_yorkie": {
+      "title": "VetCompass 2025 – Yorkshire Terriers in the UK",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12344897/"
+    },
+    "rkc_maltese": {
+      "title": "Royal Kennel Club – Maltese",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/maltese/"
+    },
+    "rkc_chihuahua_smooth": {
+      "title": "Royal Kennel Club – Chihuahua (Smooth Coat)",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-smooth-coat/"
+    },
+    "rkc_chihuahua_long": {
+      "title": "Royal Kennel Club – Chihuahua (Long Coat)",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/chihuahua-long-coat/"
+    },
+    "rkc_shih_tzu": {
+      "title": "Royal Kennel Club – Shih Tzu",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/shih-tzu/"
+    },
+    "rkc_akita_inu": {
+      "title": "Royal Kennel Club – Japanese Akita Inu",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/japanese-akita-inu/"
+    },
+    "rkc_standard_akita_inu": {
+      "title": "Royal Kennel Club – Breed standard: Japanese Akita Inu",
+      "url": "https://www.royalkennelclub.com/breed-standards/utility/japanese-akita-inu/"
+    },
+    "rkc_whippet": {
+      "title": "Royal Kennel Club – Whippet",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/whippet/"
+    },
+    "pdsa_whippet": {
+      "title": "PDSA – Whippet",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/medium-dogs/whippet"
+    },
+    "rkc_standard_whippet": {
+      "title": "Royal Kennel Club – Breed standard: Whippet",
+      "url": "https://www.royalkennelclub.com/breed-standards/hound/whippet/"
+    },
+    "rkc_staffordshire_bull_terrier": {
+      "title": "Royal Kennel Club – Staffordshire Bull Terrier",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/staffordshire-bull-terrier/"
+    },
+    "pdsa_staffordshire_bull_terrier": {
+      "title": "PDSA – Staffordshire Bull Terrier",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/medium-dogs/staffordshire-bull-terrier"
+    },
+    "rkc_jack_russell_terrier": {
+      "title": "Royal Kennel Club – Jack Russell Terrier",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/jack-russell-terrier/"
+    },
+    "pdsa_jack_russell_terrier": {
+      "title": "PDSA – Jack Russell Terrier",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/jack-russell-terrier"
+    },
+    "rkc_pug": {
+      "title": "Royal Kennel Club – Pug",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pug/"
+    },
+    "pdsa_pug": {
+      "title": "PDSA – Pug",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/pug"
+    },
+    "rkc_boxer": {
+      "title": "Royal Kennel Club – Boxer",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/boxer/"
+    },
+    "pdsa_boxer": {
+      "title": "PDSA – Boxer",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/boxer"
+    },
+    "pdsa_siberian_husky": {
+      "title": "PDSA – Siberian Husky",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/siberian-husky"
+    },
+    "petmd_cold": {
+      "title": "PetMD – how cold is too cold",
+      "url": "https://www.petmd.com/dog/care/how-cold-too-cold-dog"
+    },
+    "rkc_standard_siberian_husky": {
+      "title": "Royal Kennel Club – Breed standard: Siberian Husky",
+      "url": "https://www.royalkennelclub.com/breed-standards/working/siberian-husky/"
+    },
+    "rkc_standard_border_collie": {
+      "title": "Royal Kennel Club – Border Collie breed standard",
+      "url": "https://www.royalkennelclub.com/breed-standards/pastoral/border-collie/"
+    },
+    "rkc_bichon_frise": {
+      "title": "Royal Kennel Club – Bichon Frise",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bichon-frise/"
+    },
+    "pdsa_bichon_frise": {
+      "title": "PDSA – Bichon Frise",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/bichon-frise"
+    },
+    "rkc_pomeranian": {
+      "title": "Royal Kennel Club – Pomeranian",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pomeranian/"
+    },
+    "pdsa_pomeranian": {
+      "title": "PDSA – Pomeranian",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/pomeranian"
+    },
+    "akc_standard_pomeranian": {
+      "title": "AKC – Pomeranian breed standard",
+      "url": "https://images.akc.org/pdf/breeds/standards/Pomeranian.pdf"
+    },
+    "rkc_standard_pomeranian": {
+      "title": "Royal Kennel Club – Pomeranian breed standard",
+      "url": "https://www.royalkennelclub.com/breed-standards/toy/pomeranian/"
+    },
+    "rkc_dobermann": {
+      "title": "Royal Kennel Club – Dobermann",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dobermann/"
+    },
+    "pdsa_dobermann": {
+      "title": "PDSA – Dobermann",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/dobermann"
+    },
+    "fci_slovak_cuvac": {
+      "title": "FCI standard 142 – Slovenský čuvač",
+      "url": "https://dev.fci.be/Nomenclature/Standards/142g01-en.pdf"
+    },
+    "ukc_slovak_cuvac": {
+      "title": "United Kennel Club – Slovac Cuvac standard",
+      "url": "https://ukcdogs.com/slovac-cuvac"
+    },
+    "rkc_cavalier_king_charles_spaniel": {
+      "title": "Royal Kennel Club – Cavalier King Charles Spaniel",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/cavalier-king-charles-spaniel/"
+    },
+    "pdsa_cavalier_king_charles_spaniel": {
+      "title": "PDSA – Cavalier King Charles Spaniel",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/cavalier-king-charles-spaniel"
+    },
+    "rkc_miniature_schnauzer": {
+      "title": "Royal Kennel Club – Miniature Schnauzer",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/miniature-schnauzer/"
+    },
+    "pdsa_miniature_schnauzer": {
+      "title": "PDSA – Miniature Schnauzer",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/miniature-schnauzer"
+    }
+  },
+  "breeds": [
+    {
+      "breedId": "french_bulldog",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 6.49,
+          "ci95": [
+            3.62,
+            11.63
+          ],
+          "p": "<0.001",
+          "association": "higher_odds"
+        },
+        "exertionalHri": {
+          "oddsRatio": 2.96,
+          "ci95": [
+            1.96,
+            4.47
+          ],
+          "p": "<0.001",
+          "association": "higher_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility",
+          "short_coat_may_reduce_insulation",
+          "thin_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_frenchie",
+              "pdsa_frenchie"
+            ]
+          },
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_frenchie"
+            ]
+          },
+          {
+            "trait": "density",
+            "value": "THIN",
+            "evidence": "source",
+            "sourceIds": [
+              "petmd_breeds"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "high_risk_comparator",
+          "sampleN": null,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "labrador_retriever",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1,
+          "reference": true,
+          "ci95": null,
+          "p": null
+        },
+        "exertionalHri": {
+          "oddsRatio": 1,
+          "reference": true,
+          "ci95": null,
+          "p": null
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation",
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_labrador_retriever"
+            ]
+          },
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_labrador_retriever"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_labrador_retriever"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "golden_retriever",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 2.65,
+          "ci95": [
+            1.4,
+            5.01
+          ],
+          "p": "0.003",
+          "association": "higher_odds"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.25,
+          "ci95": [
+            0.65,
+            2.39
+          ],
+          "p": "0.499",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_golden_retriever"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_golden_retriever"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "german_shepherd_dog",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.92,
+          "ci95": [
+            0.35,
+            2.48
+          ],
+          "p": "0.874",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.33,
+          "ci95": [
+            0.14,
+            0.76
+          ],
+          "p": "0.01",
+          "association": "lower_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_german_shepherd_dog"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_german_shepherd_dog"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "dachshund",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [],
+        "underlyingDraftTraits": [],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "poodle",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [],
+        "underlyingDraftTraits": [],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 17,
+          "studyBreedLabel": "Poodle",
+          "source": "kim_trachea_2024",
+          "mapping": "size unspecified"
+        },
+        "clinicalPredisposition": {
+          "sources": [
+            "cornell_trachea",
+            "tvp_breed_respiratory"
+          ],
+          "scope": "Toy Poodle only"
+        }
+      }
+    },
+    {
+      "breedId": "beagle",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1.15,
+          "ci95": [
+            0.34,
+            3.86
+          ],
+          "p": "0.827",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.25,
+          "ci95": [
+            0.06,
+            1.01
+          ],
+          "p": "0.052",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_beagle"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "rottweiler",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.86,
+          "ci95": [
+            0.2,
+            3.69
+          ],
+          "p": "0.841",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.96,
+          "ci95": [
+            0.42,
+            2.24
+          ],
+          "p": "0.931",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [],
+        "underlyingDraftTraits": [],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "german_shorthaired_pointer",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_german_shorthaired_pointer"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "bulldog",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 13.95,
+          "ci95": [
+            8.01,
+            24.29
+          ],
+          "p": "<0.001",
+          "association": "higher_odds"
+        },
+        "exertionalHri": {
+          "oddsRatio": 3.73,
+          "ci95": [
+            2.34,
+            5.93
+          ],
+          "p": "<0.001",
+          "association": "higher_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_bulldog"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "high_risk_comparator",
+          "sampleN": null,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "yorkshire_terrier",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1.05,
+          "ci95": [
+            0.49,
+            2.25
+          ],
+          "p": "0.898",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.52,
+          "ci95": [
+            0.29,
+            0.96
+          ],
+          "p": "0.036",
+          "association": "lower_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_yorkie",
+              "vetcompass_yorkie"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 6,
+          "studyBreedLabel": "Yorkshire Terrier",
+          "source": "kim_trachea_2024"
+        },
+        "clinicalPredisposition": {
+          "sources": [
+            "cornell_trachea",
+            "tvp_tracheal_collapse"
+          ],
+          "scope": "breed-level clinical susceptibility, not individual diagnosis"
+        }
+      }
+    },
+    {
+      "breedId": "maltese",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_maltese"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "no_clinically_affected_in_sample",
+          "sampleN": 32,
+          "source": "boas_fourteen_breeds",
+          "note": "One grade 1; no grade 2 or 3. Not zero population risk."
+        },
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 34,
+          "studyBreedLabel": "Maltese",
+          "source": "kim_trachea_2024"
+        },
+        "clinicalPredisposition": {
+          "sources": [
+            "tvp_breed_respiratory"
+          ],
+          "scope": "breed-level clinical susceptibility, not individual diagnosis"
+        }
+      }
+    },
+    {
+      "breedId": "chihuahua",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.44,
+          "ci95": [
+            0.17,
+            1.18
+          ],
+          "p": "0.102",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.21,
+          "ci95": [
+            0.09,
+            0.45
+          ],
+          "p": "<0.001",
+          "association": "lower_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_chihuahua_smooth",
+              "rkc_chihuahua_long"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "mild",
+          "sampleN": 47,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 8,
+          "studyBreedLabel": "Chihuahua",
+          "source": "kim_trachea_2024"
+        },
+        "clinicalPredisposition": {
+          "sources": [
+            "vca_trachea"
+          ],
+          "scope": "breed-level clinical susceptibility, not individual diagnosis"
+        }
+      }
+    },
+    {
+      "breedId": "shih_tzu",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.47,
+          "ci95": [
+            0.18,
+            1.24
+          ],
+          "p": "0.127",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.25,
+          "ci95": [
+            0.12,
+            0.53
+          ],
+          "p": "<0.001",
+          "association": "lower_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_shih_tzu"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "moderate",
+          "sampleN": 42,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 3,
+          "studyBreedLabel": "Shih-Tzu",
+          "source": "kim_trachea_2024"
+        },
+        "clinicalPredisposition": {
+          "sources": [
+            "vca_trachea"
+          ],
+          "scope": "breed-level clinical susceptibility, not individual diagnosis"
+        }
+      }
+    },
+    {
+      "breedId": "akita_inu",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation",
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_akita_inu"
+            ]
+          },
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_akita_inu"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_akita_inu"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "whippet",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation",
+          "thin_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_whippet",
+              "pdsa_whippet"
+            ]
+          },
+          {
+            "trait": "density",
+            "value": "THIN",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_whippet",
+              "petmd_breeds"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "staffordshire_bull_terrier",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1.5,
+          "ci95": [
+            0.84,
+            2.68
+          ],
+          "p": "0.175",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.56,
+          "ci95": [
+            1.09,
+            2.22
+          ],
+          "p": "0.015",
+          "association": "higher_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_staffordshire_bull_terrier",
+              "pdsa_staffordshire_bull_terrier"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "mild",
+          "sampleN": 120,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "jack_russell_terrier",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.55,
+          "ci95": [
+            0.25,
+            1.21
+          ],
+          "p": "0.135",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.43,
+          "ci95": [
+            0.25,
+            0.73
+          ],
+          "p": "0.002",
+          "association": "lower_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_jack_russell_terrier",
+              "pdsa_jack_russell_terrier"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "pug",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 3.24,
+          "ci95": [
+            1.67,
+            6.29
+          ],
+          "p": "<0.001",
+          "association": "higher_odds"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.58,
+          "ci95": [
+            0.97,
+            2.56
+          ],
+          "p": "0.064",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility",
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_pug",
+              "pdsa_pug"
+            ]
+          },
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_pug",
+              "pdsa_pug"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "high_risk_comparator",
+          "sampleN": null,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": {
+          "sources": [
+            "tvp_tracheal_collapse"
+          ],
+          "scope": "breed-level clinical susceptibility, not individual diagnosis"
+        }
+      }
+    },
+    {
+      "breedId": "boxer",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 2.26,
+          "ci95": [
+            0.95,
+            5.34
+          ],
+          "p": "0.064",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.31,
+          "ci95": [
+            0.68,
+            2.5
+          ],
+          "p": "0.418",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_boxer",
+              "pdsa_boxer"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "mild",
+          "sampleN": 79,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "siberian_husky",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1.18,
+          "ci95": [
+            0.28,
+            5.06
+          ],
+          "p": "0.822",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.61,
+          "ci95": [
+            0.19,
+            1.95
+          ],
+          "p": "0.405",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "pdsa_siberian_husky",
+              "petmd_cold"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_siberian_husky"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter",
+        "directBreedObservation": "Cornell names Siberian Huskies as an example of greater cold tolerance with a thick double coat; no temperature or duration limit."
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "border_collie",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1.08,
+          "ci95": [
+            0.47,
+            2.44
+          ],
+          "p": "0.862",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.15,
+          "ci95": [
+            0.71,
+            1.88
+          ],
+          "p": "0.566",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_border_collie"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_border_collie"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "english_cocker_spaniel",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.88,
+          "ci95": [
+            0.35,
+            2.2
+          ],
+          "p": "0.788",
+          "association": "inconclusive_at_95_percent",
+          "studyBreedLabel": "Cocker Spaniel",
+          "mapping": "provisional; English not specified"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.52,
+          "ci95": [
+            0.3,
+            0.91
+          ],
+          "p": "0.022",
+          "association": "lower_odds",
+          "studyBreedLabel": "Cocker Spaniel",
+          "mapping": "provisional; English not specified"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [],
+        "underlyingDraftTraits": [],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 1,
+          "studyBreedLabel": "Cocker Spaniel",
+          "source": "kim_trachea_2024",
+          "mapping": "provisional; precise subtype not specified"
+        },
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "bichon_frise",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 0.68,
+          "ci95": [
+            0.2,
+            2.27
+          ],
+          "p": "0.525",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.16,
+          "ci95": [
+            0.04,
+            0.64
+          ],
+          "p": "0.01",
+          "association": "lower_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_bichon_frise",
+              "pdsa_bichon_frise"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 5,
+          "studyBreedLabel": "Bichon Frise",
+          "source": "kim_trachea_2024"
+        },
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "pomeranian",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 2.12,
+          "ci95": [
+            0.48,
+            9.3
+          ],
+          "p": "0.319",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.08,
+          "ci95": [
+            0.46,
+            2.51
+          ],
+          "p": "0.86",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility",
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_pomeranian",
+              "pdsa_pomeranian"
+            ]
+          },
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "akc_standard_pomeranian",
+              "rkc_standard_pomeranian"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_standard_pomeranian",
+              "akc_standard_pomeranian"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "mild",
+          "sampleN": 51,
+          "source": "boas_fourteen_breeds",
+          "note": "No grade 2 or 3 in this sample."
+        },
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 25,
+          "studyBreedLabel": "Pomeranian",
+          "source": "kim_trachea_2024"
+        },
+        "clinicalPredisposition": {
+          "sources": [
+            "cornell_trachea",
+            "tvp_tracheal_collapse"
+          ],
+          "scope": "breed-level clinical susceptibility, not individual diagnosis"
+        }
+      }
+    },
+    {
+      "breedId": "dobermann",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "short_coat_may_reduce_insulation"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "coat",
+            "value": "SHORT",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_dobermann",
+              "pdsa_dobermann"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "slovak_cuvac",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "dense_double_coat_can_improve_cold_tolerance"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "density",
+            "value": "THICK",
+            "evidence": "source",
+            "sourceIds": [
+              "fci_slovak_cuvac",
+              "ukc_slovak_cuvac"
+            ]
+          },
+          {
+            "trait": "undercoat",
+            "value": true,
+            "evidence": "source",
+            "sourceIds": [
+              "fci_slovak_cuvac",
+              "ukc_slovak_cuvac"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "cavalier_king_charles_spaniel",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 3.45,
+          "ci95": [
+            1.86,
+            6.42
+          ],
+          "p": "<0.001",
+          "association": "higher_odds"
+        },
+        "exertionalHri": {
+          "oddsRatio": 1.69,
+          "ci95": [
+            1.06,
+            2.67
+          ],
+          "p": "0.026",
+          "association": "higher_odds"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_cavalier_king_charles_spaniel",
+              "pdsa_cavalier_king_charles_spaniel"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": {
+          "studyRiskGroup": "mild",
+          "sampleN": 73,
+          "source": "boas_fourteen_breeds"
+        },
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "australian_shepherd",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [],
+        "underlyingDraftTraits": [],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "bernese_mountain_dog",
+      "heat": {
+        "generalHri": null,
+        "exertionalHri": null,
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [],
+        "underlyingDraftTraits": [],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": null,
+        "clinicalPredisposition": null
+      }
+    },
+    {
+      "breedId": "miniature_schnauzer",
+      "heat": {
+        "generalHri": {
+          "oddsRatio": 1.08,
+          "ci95": [
+            0.32,
+            3.64
+          ],
+          "p": "0.900",
+          "association": "inconclusive_at_95_percent"
+        },
+        "exertionalHri": {
+          "oddsRatio": 0.49,
+          "ci95": [
+            0.18,
+            1.35
+          ],
+          "p": "0.168",
+          "association": "inconclusive_at_95_percent"
+        },
+        "validatedWalkCoefficient": null
+      },
+      "cold": {
+        "validatedWalkCoefficient": null,
+        "qualitativeIndicators": [
+          "small_size_can_increase_cold_susceptibility"
+        ],
+        "underlyingDraftTraits": [
+          {
+            "trait": "size",
+            "value": "SMALL",
+            "evidence": "source",
+            "sourceIds": [
+              "rkc_miniature_schnauzer",
+              "pdsa_miniature_schnauzer"
+            ]
+          }
+        ],
+        "guidanceSource": "cornell_winter"
+      },
+      "airway": {
+        "boas": null,
+        "trachealCollapseCaseSeries": {
+          "countAmong110Cases": 2,
+          "studyBreedLabel": "Schnauzer",
+          "source": "kim_trachea_2024",
+          "mapping": "provisional; precise subtype not specified"
+        },
+        "clinicalPredisposition": null
+      }
+    }
+  ],
+  "base": {
+    "repository": "arolandme/MiaWalkApp",
+    "ref": "master",
+    "path": "app/src/main/assets/breeds.json",
+    "dataVersion": 10,
+    "blobSha": "aaf613097472cb416a9678ed68fd97a4e3757cd0"
+  }
+}
