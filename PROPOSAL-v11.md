@@ -34,10 +34,14 @@ number and not a diagnosis.
 | B4 | English Cocker Spaniel, `flatFace` | null | false | source | FCI 5 (2026): the stop is midway between nose and occiput |
 | B5 | Yorkshire Terrier, `flatFace` | false (chosen) | null | unverified | v10 took it from a heat study. That says nothing about the shape of the head |
 | B6 | Maltese, `sensitiveTrachea` | true (chosen) | true | source | Today's Veterinary Practice, Breed-Specific Respiratory Disease: Maltese is named |
+| B7 | Bernese Mountain Dog, `undercoat` | null | true | source | FCI, illustrated standard 45 of the Swiss club (2020): "long top coat and undercoat must be present" |
 
-Why nothing changes: the engine uses the undercoat only together with a thick `density`, which is null for the Bichon and THIN for the
-French Bulldog. It reads `flatFace` only when it is `true`. If somebody later fills in `density` THICK for the Bichon, the app stops
-offering it a coat between 3 and 10 °C felt, so that would need approval of its own.
+Why nothing changes: the engine uses the undercoat only together with a thick `density`, which is null for the Bichon and the Bernese and THIN for the
+French Bulldog. It reads `flatFace` only when it is `true`. If somebody later fills in `density` THICK for one of these two, the app
+stops offering it a coat between 3 and 10 °C felt, so that would need approval of its own.
+
+B7 was left out at first, because FCI 45 names "double coat (Stockhaar)" as a disqualifying fault. ChatGPT found the illustrated
+standard. It names the same fault and still requires an undercoat under the long top coat, so the two do not contradict each other.
 
 `flatFace` false describes the head in the standard. It never means that a dog breathes without trouble.
 
@@ -46,8 +50,6 @@ time." The numbers stay.
 
 ## 3. Left out, and why
 
-- **Bernese Mountain Dog, `undercoat` true.** The sources disagree. AKC lists the breed among long double coats. FCI 45 does not mention an
-  undercoat and names "double coat (Stockhaar)" as a disqualifying fault. It stays null.
 - **Senior ages of 9 and 10** from the table of illustrative floors. They would begin the careful rules later than today (general 8, or an
   earlier age of the breed). Rejected for all breeds.
 - **Senior age 8** for Akita Inu, Dobermann, Siberian Husky and Chihuahua. It equals the general value, so it adds an estimate and no use.
@@ -81,11 +83,11 @@ strict general value of 1.0.
 | `flatFace` | 21 | 20 |
 | `density` | 20 | 20 |
 | `seniorFromYears` | 18 | 17 |
-| `undercoat` | 18 | 16 |
+| `undercoat` | 18 | 15 |
 | `size` | 6 | 6 |
 | `coat` | 5 | 5 |
 | `dailyMinutes` | 2 | 2 |
-| Together | 167 | 163 |
+| Together | 167 | 162 |
 
 Open questions for a vet:
 
@@ -97,5 +99,5 @@ Open questions for a vet:
 ## 6. After approval
 
 Write the approved rows into `breeds.json` of the app as data version 11, add the new sources once each (`tvp_tracheal_collapse`,
-`tvp_breed_respiratory`, four FCI standards and the Dogs Trust table if A1 is approved), add a chapter to `docs/BREEDS.md`, and run only `BreedFileTest` and
+`tvp_breed_respiratory`, five FCI standards and the Dogs Trust table if A1 is approved), add a chapter to `docs/BREEDS.md`, and run only `BreedFileTest` and
 `CanineWalkingEngineTest`. The public file is still version 8. Signing and publishing it needs a separate yes from the owner.
