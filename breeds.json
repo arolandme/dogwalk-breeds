@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 12,
+ "dataVersion": 13,
  "published": "2026-12-26",
  "general": [
   "pdsa_exercise",
@@ -590,6 +590,14 @@
   "cambridge_boas_signs": {
    "title": "University of Cambridge – BOAS: recognition and diagnosis",
    "url": "https://www.vet.cam.ac.uk/boas/about-boas/recognition-diagnosis"
+  },
+  "doberman_2023": {
+   "title": "Wade et al. 2023 – Genetic diversity and inherited disease risk in the Doberman",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10240686/"
+  },
+  "dvm360_dog_aging_2026": {
+   "title": "dvm360, 7 December 2026 – Dog Aging Project analysis of longevity (secondary source)",
+   "url": "https://www.dvm360.com/view/dog-aging-project-analysis-finds-where-people-live-longer-pets-do-a-well"
   }
  },
  "breeds": [
@@ -3336,7 +3344,7 @@
     "de": "Wann mit dem Dobermann raus"
    },
    "look": "dobermann",
-   "version": 2,
+   "version": 3,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -3401,15 +3409,25 @@
      "note": "No specific verified value selected."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "No specific verified value selected."
+     "value": 6,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "doberman_2023",
+      "mcmillan_2024",
+      "dvm360_dog_aging_2026"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. The sources disagree: 9.14 years at birth (owner survey, 2023), a median of 8.4 years (Dog Aging Project 2026, read only as reported by dvm360) and of 11.2 years (UK 2024). Conservative estimate from the two lower ones, rounded down. A vet should review it."
     }
    },
    "sources": [
     "rkc_dobermann",
     "pdsa_dobermann",
-    "rkc_standard_dobermann"
+    "rkc_standard_dobermann",
+    "aaha_senior",
+    "doberman_2023",
+    "mcmillan_2024",
+    "dvm360_dog_aging_2026"
    ]
   },
   {
