@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": 8,
- "published": "2026-12-24",
+ "dataVersion": 11,
+ "published": "2026-12-26",
  "general": [
   "pdsa_exercise",
   "hall_2020",
@@ -67,7 +67,19 @@
     "id": "yorkshire_terrier"
    }
   ],
-  "scope": "Top 10 in the AKC US 2025 registration ranking, plus Yorkshire Terrier (rank 13) and ten breeds added on request: Maltese, Chihuahua, Shih Tzu, Akita Inu, Whippet, Staffordshire Bull Terrier, Jack Russell Terrier, Pug, Boxer, Siberian Husky. Not a Slovak or global ranking."
+  "scope": "Top 10 in the AKC US 2025 registration ranking, plus Yorkshire Terrier (rank 13) and ten breeds added on request: Maltese, Chihuahua, Shih Tzu, Akita Inu, Whippet, Staffordshire Bull Terrier, Jack Russell Terrier, Pug, Boxer, Siberian Husky. Not a Slovak or global ranking. Ten additional breeds selected for practical coverage in this draft; not claimed to be a popularity ranking.",
+  "additionalBreeds": [
+   "border_collie",
+   "english_cocker_spaniel",
+   "bichon_frise",
+   "pomeranian",
+   "dobermann",
+   "slovak_cuvac",
+   "cavalier_king_charles_spaniel",
+   "australian_shepherd",
+   "bernese_mountain_dog",
+   "miniature_schnauzer"
+  ]
  },
  "sources": {
   "rkc_frenchie": {
@@ -405,6 +417,170 @@
   "hall_exertional_2020": {
    "title": "Hall et al. 2020, Animals – exertional heat-related illness",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459873/"
+  },
+  "aaha_senior": {
+   "title": "AAHA 2023 – Senior care guidelines: defining the senior patient",
+   "url": "https://www.aaha.org/resources/2023-aaha-senior-care-guidelines-for-dogs-and-cats/defining-the-senior-patient/"
+  },
+  "mcmillan_2024": {
+   "title": "McMillan et al. 2024 – Longevity of companion dog breeds",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10834484/"
+  },
+  "life_tables_2022": {
+   "title": "Life tables of companion dogs in the United Kingdom, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050668/"
+  },
+  "anicom_2024": {
+   "title": "Anicom 2024 – Heatstroke claims of dogs by breed (Japan)",
+   "url": "https://mag.anicom-sompo.co.jp/27293"
+  },
+  "mcmillan_2024_correction": {
+   "title": "McMillan et al. 2024 – corrected longevity figure 3",
+   "url": "https://www.nature.com/articles/s41598-024-59331-w.pdf"
+  },
+  "rkc_border_collie": {
+   "title": "Royal Kennel Club – Border Collie",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/border-collie/"
+  },
+  "pdsa_border_collie": {
+   "title": "PDSA – Border Collie",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/medium-dogs/border-collie"
+  },
+  "rkc_standard_border_collie": {
+   "title": "Royal Kennel Club – Border Collie breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/pastoral/border-collie/"
+  },
+  "rkc_english_cocker_spaniel": {
+   "title": "Royal Kennel Club – English Cocker Spaniel",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/gundog/spaniel-cocker/"
+  },
+  "pdsa_english_cocker_spaniel": {
+   "title": "PDSA – English Cocker Spaniel",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/medium-dogs/cocker-spaniel"
+  },
+  "rkc_bichon_frise": {
+   "title": "Royal Kennel Club – Bichon Frise",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/bichon-frise/"
+  },
+  "pdsa_bichon_frise": {
+   "title": "PDSA – Bichon Frise",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/bichon-frise"
+  },
+  "rkc_standard_bichon_frise": {
+   "title": "Royal Kennel Club – Bichon Frise breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/toy/bichon-frise/"
+  },
+  "rkc_pomeranian": {
+   "title": "Royal Kennel Club – Pomeranian",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/pomeranian/"
+  },
+  "pdsa_pomeranian": {
+   "title": "PDSA – Pomeranian",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/pomeranian"
+  },
+  "rkc_standard_pomeranian": {
+   "title": "Royal Kennel Club – Pomeranian breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/toy/pomeranian/"
+  },
+  "akc_standard_pomeranian": {
+   "title": "AKC – Pomeranian breed standard",
+   "url": "https://images.akc.org/pdf/breeds/standards/Pomeranian.pdf"
+  },
+  "rkc_dobermann": {
+   "title": "Royal Kennel Club – Dobermann",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/dobermann/"
+  },
+  "pdsa_dobermann": {
+   "title": "PDSA – Dobermann",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/dobermann"
+  },
+  "rkc_standard_dobermann": {
+   "title": "Royal Kennel Club – Dobermann breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/working/dobermann/"
+  },
+  "fci_slovak_cuvac": {
+   "title": "FCI standard 142 – Slovenský čuvač",
+   "url": "https://dev.fci.be/Nomenclature/Standards/142g01-en.pdf"
+  },
+  "ukc_slovak_cuvac": {
+   "title": "United Kennel Club – Slovac Cuvac standard",
+   "url": "https://ukcdogs.com/slovac-cuvac"
+  },
+  "rkc_cavalier_king_charles_spaniel": {
+   "title": "Royal Kennel Club – Cavalier King Charles Spaniel",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/toy/cavalier-king-charles-spaniel/"
+  },
+  "pdsa_cavalier_king_charles_spaniel": {
+   "title": "PDSA – Cavalier King Charles Spaniel",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/cavalier-king-charles-spaniel"
+  },
+  "rkc_australian_shepherd": {
+   "title": "Royal Kennel Club – Australian Shepherd",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/pastoral/australian-shepherd/"
+  },
+  "pdsa_australian_shepherd": {
+   "title": "PDSA – Australian Shepherd",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/large-dogs/australian-shepherd"
+  },
+  "rkc_standard_australian_shepherd": {
+   "title": "Royal Kennel Club – Australian Shepherd breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/pastoral/australian-shepherd/"
+  },
+  "rkc_bernese_mountain_dog": {
+   "title": "Royal Kennel Club – Bernese Mountain Dog",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/working/bernese-mountain-dog/"
+  },
+  "rkc_standard_bernese_mountain_dog": {
+   "title": "Royal Kennel Club – Bernese Mountain Dog breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/working/bernese-mountain-dog/"
+  },
+  "rkc_miniature_schnauzer": {
+   "title": "Royal Kennel Club – Miniature Schnauzer",
+   "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/utility/miniature-schnauzer/"
+  },
+  "pdsa_miniature_schnauzer": {
+   "title": "PDSA – Miniature Schnauzer",
+   "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/miniature-schnauzer"
+  },
+  "rkc_standard_miniature_schnauzer": {
+   "title": "Royal Kennel Club – Miniature Schnauzer breed standard",
+   "url": "https://www.royalkennelclub.com/breed-standards/utility/miniature-schnauzer/"
+  },
+  "bernese_switzerland_2016": {
+   "title": "Klopfenstein et al. 2016 – Life expectancy of Bernese mountain dogs in Switzerland",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4960675/"
+  },
+  "dogstrust_lifespan_2024": {
+   "title": "Dogs Trust 2024 – Life expectancy by breed (table of McMillan et al. 2024)",
+   "url": "https://www.dogstrust.org.uk/downloads/life-expectancy-breeds-table-2024.pdf"
+  },
+  "tvp_tracheal_collapse": {
+   "title": "Today's Veterinary Practice – Tracheal Collapse",
+   "url": "https://todaysveterinarypractice.com/respiratory-medicine/tracheal-collapse"
+  },
+  "tvp_breed_respiratory": {
+   "title": "Today's Veterinary Practice – Breed-Specific Respiratory Disease In Dogs: From Bulldogs To Terriers",
+   "url": "https://todaysveterinarypractice.com/respiratory-medicine/breed-specific-respiratory-disease-dogs-bulldogs-terriers/"
+  },
+  "fci_french_bulldog": {
+   "title": "FCI standard 101 – French Bulldog",
+   "url": "https://www.fci.be/Nomenclature/Standards/101g09-en.pdf"
+  },
+  "fci_bichon_frise": {
+   "title": "FCI standard 215 – Bichon Frise",
+   "url": "https://www.fci.be/Nomenclature/Standards/215g09-en.pdf"
+  },
+  "fci_beagle": {
+   "title": "FCI standard 161 – Beagle",
+   "url": "https://www.fci.be/Nomenclature/Standards/161g06-en.pdf"
+  },
+  "fci_english_cocker_spaniel": {
+   "title": "FCI standard 5 – English Cocker Spaniel",
+   "url": "https://www.fci.be/Nomenclature/Standards/005g08-en.pdf"
+  },
+  "fci_bernese_illustrated": {
+   "title": "FCI – Illustrated standard 45, Bernese Mountain Dog (Swiss club, 2020)",
+   "url": "https://www.fci.be/Nomenclature/Education/045g02-PRE-en.pdf"
   }
  },
  "breeds": [
@@ -421,8 +597,8 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "frenchie",
-   "version": 2,
-   "verifiedOn": "2026-12-24",
+   "version": 4,
+   "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -448,8 +624,12 @@
      ]
     },
     "undercoat": {
-     "value": null,
-     "evidence": "unverified"
+     "value": false,
+     "evidence": "source",
+     "sources": [
+      "fci_french_bulldog"
+     ],
+     "note": "Breed standard: \"without undercoat\". One dog may differ."
     },
     "size": {
      "value": "SMALL",
@@ -468,20 +648,28 @@
      ]
     },
     "sensitiveTrachea": {
-     "value": false,
-     "evidence": "estimate"
+     "value": null,
+     "evidence": "unverified",
+     "note": "No source says that the breed is prone to it or free of it. BOAS is a different illness."
     },
     "coldFactor": {
      "value": 1.0,
-     "evidence": "estimate"
+     "evidence": "estimate",
+     "note": "Our estimate, not a validated factor of temperature or walking time."
     },
     "heatFactor": {
      "value": 1.0,
-     "evidence": "estimate"
+     "evidence": "estimate",
+     "note": "Our estimate, not a validated factor of temperature or walking time."
     },
     "seniorFromYears": {
-     "value": 8,
-     "evidence": "estimate"
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "mcmillan_2024"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
    "sources": [
@@ -491,7 +679,10 @@
     "frenchie_treadmill",
     "rvc_heat",
     "cambridge_boas",
-    "petmd_breeds"
+    "petmd_breeds",
+    "aaha_senior",
+    "mcmillan_2024",
+    "fci_french_bulldog"
    ]
   },
   {
@@ -507,7 +698,7 @@
     "de": "Wann mit dem Labrador raus"
    },
    "look": "labrador",
-   "version": 2,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -532,13 +723,12 @@
      ]
     },
     "density": {
-     "value": null,
-     "evidence": "unverified",
+     "value": "THICK",
+     "evidence": "source",
      "sources": [
       "rkc_standard_labrador_retriever"
      ],
-     "sourceValue": "dense coat or undercoat",
-     "note": "Breed standard describes density; do not equate this with a validated thermal coefficient. Map to the app's supported enum after review."
+     "note": "Breed standard explicitly describes dense coat or dense undercoat; individual coat condition may vary. No thermal coefficient is inferred."
     },
     "undercoat": {
      "value": true,
@@ -579,9 +769,13 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 8,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "Conservative estimate: floor(0.75 × 11.77 years, UK population estimate). Not a validated cutoff for an individual."
     }
    },
    "sourceObservations": {
@@ -599,9 +793,11 @@
    "sources": [
     "rkc_labrador_retriever",
     "rkc_standard_labrador_retriever",
-    "rvc_heat_risk_review"
+    "rvc_heat_risk_review",
+    "aaha_senior",
+    "life_tables_2022"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "golden_retriever",
@@ -616,7 +812,7 @@
     "de": "Wann mit dem Golden Retriever raus"
    },
    "look": "golden",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -647,13 +843,12 @@
      ]
     },
     "density": {
-     "value": null,
-     "evidence": "unverified",
+     "value": "THICK",
+     "evidence": "source",
      "sources": [
       "rkc_standard_golden_retriever"
      ],
-     "sourceValue": "dense coat or undercoat",
-     "note": "Breed standard describes density; do not equate this with a validated thermal coefficient. Map to the app's supported enum after review."
+     "note": "Breed standard explicitly describes dense coat or dense undercoat; individual coat condition may vary. No thermal coefficient is inferred."
     },
     "undercoat": {
      "value": true,
@@ -688,7 +883,10 @@
     "heatFactor": {
      "value": null,
      "evidence": "unverified",
-     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+     "sources": [
+      "rvc_heat_risk_review"
+     ],
+     "note": "RVC reports increased heat-related illness risk relative to Labrador Retriever. This is not a validated temperature or walk-duration multiplier; retain general precaution."
     },
     "seniorFromYears": {
      "value": null,
@@ -718,7 +916,7 @@
     "rkc_standard_golden_retriever",
     "rvc_heat_risk_review"
    ],
-   "verifiedOn": "2026-12-23"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "german_shepherd_dog",
@@ -733,7 +931,7 @@
     "de": "Wann mit dem Schäferhund raus"
    },
    "look": "shepherd",
-   "version": 1,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -762,13 +960,12 @@
      "note": "Multiple coat lengths; use the actual dog's coat."
     },
     "density": {
-     "value": null,
-     "evidence": "unverified",
+     "value": "THICK",
+     "evidence": "source",
      "sources": [
       "rkc_standard_german_shepherd_dog"
      ],
-     "sourceValue": "dense coat or undercoat",
-     "note": "Breed standard describes density; do not equate this with a validated thermal coefficient. Map to the app's supported enum after review."
+     "note": "Breed standard explicitly describes dense coat or dense undercoat; individual coat condition may vary. No thermal coefficient is inferred."
     },
     "undercoat": {
      "value": true,
@@ -806,9 +1003,13 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
    "sourceObservations": {
@@ -827,9 +1028,11 @@
    "sources": [
     "rkc_german_shepherd_dog",
     "pdsa_german_shepherd_dog",
-    "rkc_standard_german_shepherd_dog"
+    "rkc_standard_german_shepherd_dog",
+    "aaha_senior",
+    "life_tables_2022"
    ],
-   "verifiedOn": "2026-12-23",
+   "verifiedOn": "2026-12-26",
    "aliases": [
     "german_shepherd"
    ]
@@ -846,8 +1049,12 @@
     "en": "When to walk a Dachshund",
     "de": "Wann mit dem Dackel raus"
    },
+   "aliases": [
+    "dachshund_standard",
+    "dachshund_miniature"
+   ],
    "look": "dachshund",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": null,
@@ -856,7 +1063,7 @@
       "rkc_dachshund",
       "pdsa_dachshund"
      ],
-     "note": "Source activity varies by size and conflicts in definition; ask for variant before selecting a default.",
+     "note": "Differs by type, see \"variants\"; the app asks the owner. Older versions of the app do not know the types and use their general value.",
      "observations": [
       {
        "source": "rkc_dachshund",
@@ -925,6 +1132,48 @@
      "note": "Age and health should be individualized; no verified age boundary selected."
     }
    },
+   "variantQuestion": {
+    "sk": "Aký je váš jazvečík?",
+    "en": "Which Dachshund do you have?",
+    "de": "Welchen Dackel hast du?"
+   },
+   "variants": [
+    {
+     "id": "dachshund_standard",
+     "names": {
+      "sk": "Štandardný",
+      "en": "Standard",
+      "de": "Standard"
+     },
+     "dailyMinutes": {
+      "value": 60,
+      "evidence": "chosen",
+      "sources": [
+       "rkc_dachshund",
+       "pdsa_dachshund"
+      ],
+      "note": "RKC: up to 1 hour, PDSA: at least 1 hour. One walk does not get longer than for a Dachshund of an unknown type; the dog gets more walks."
+     }
+    },
+    {
+     "id": "dachshund_miniature",
+     "names": {
+      "sk": "Miniatúrny",
+      "en": "Miniature",
+      "de": "Zwerg"
+     },
+     "dailyMinutes": {
+      "value": 30,
+      "evidence": "chosen",
+      "sources": [
+       "rkc_dachshund_variant_1",
+       "rkc_dachshund_variant_2",
+       "pdsa_dachshund"
+      ],
+      "note": "RKC: up to 1 hour, PDSA: at least 30 minutes."
+     }
+    }
+   ],
    "sourceObservations": {
     "catalogue": {
      "source": "rkc_dachshund",
@@ -977,7 +1226,7 @@
     "rkc_dachshund_variant_2",
     "rkc_dachshund_variant_3"
    ],
-   "verifiedOn": "2026-12-23"
+   "verifiedOn": "2026-12-24"
   },
   {
    "id": "poodle",
@@ -1128,7 +1377,7 @@
     "de": "Wann mit dem Beagle raus"
    },
    "look": "beagle",
-   "version": 2,
+   "version": 4,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1159,13 +1408,12 @@
      ]
     },
     "density": {
-     "value": null,
-     "evidence": "unverified",
+     "value": "THICK",
+     "evidence": "source",
      "sources": [
       "rkc_standard_beagle"
      ],
-     "sourceValue": "dense coat or undercoat",
-     "note": "Breed standard describes density; do not equate this with a validated thermal coefficient. Map to the app's supported enum after review."
+     "note": "Breed standard explicitly describes dense coat or dense undercoat; individual coat condition may vary. No thermal coefficient is inferred."
     },
     "undercoat": {
      "value": null,
@@ -1182,9 +1430,12 @@
      "note": "Sources differ: small (RKC), medium (PDSA)."
     },
     "flatFace": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Head shape/risk not established for this record; use actual dog profile rather than assuming normal breathing."
+     "value": false,
+     "evidence": "source",
+     "sources": [
+      "fci_beagle"
+     ],
+     "note": "The stop divides the head as equally as possible. Shape of the head in the breed standard. It does not mean that a dog breathes without trouble."
     },
     "sensitiveTrachea": {
      "value": null,
@@ -1202,9 +1453,13 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "Conservative estimate: floor(0.75 × 9.85 years, UK population estimate). Not a validated cutoff for an individual."
     }
    },
    "sourceObservations": {
@@ -1222,9 +1477,12 @@
    "sources": [
     "rkc_beagle",
     "pdsa_beagle",
-    "rkc_standard_beagle"
+    "rkc_standard_beagle",
+    "aaha_senior",
+    "life_tables_2022",
+    "fci_beagle"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "rottweiler",
@@ -1239,7 +1497,7 @@
     "de": "Wann mit dem Rottweiler raus"
    },
    "look": "rottweiler",
-   "version": 1,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -1263,14 +1521,12 @@
      ]
     },
     "coat": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Catalogue and breed-standard length descriptors differ; confirm app mapping and actual coat.",
+     "value": "MEDIUM",
+     "evidence": "source",
      "sources": [
-      "rkc_rottweiler",
       "rkc_standard_rottweiler"
      ],
-     "sourceValue": "Short"
+     "note": "Standard specifies a medium-length topcoat."
     },
     "density": {
      "value": null,
@@ -1313,9 +1569,13 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "dogstrust_lifespan_2024"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. 0.75 × 10.6 years (median, 95 % CI 10.4-10.7), rounded down. A vet should review it."
     }
    },
    "sourceObservations": {
@@ -1333,9 +1593,11 @@
    "sources": [
     "rkc_rottweiler",
     "pdsa_rottweiler",
-    "rkc_standard_rottweiler"
+    "rkc_standard_rottweiler",
+    "aaha_senior",
+    "dogstrust_lifespan_2024"
    ],
-   "verifiedOn": "2026-12-23"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "german_shorthaired_pointer",
@@ -1454,7 +1716,7 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "bulldog",
-   "version": 3,
+   "version": 5,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1526,12 +1788,16 @@
       "hall_2020",
       "hall_exertional_2020"
      ],
-     "note": "Direction from two studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it."
+     "note": "Direction from two studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it. Our estimate, not a validated factor of temperature or walking time."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "mcmillan_2024"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
    "sourceObservations": {
@@ -1556,7 +1822,9 @@
     "cambridge_boas_general",
     "rvc_heat_risk_review",
     "hall_2020",
-    "hall_exertional_2020"
+    "hall_exertional_2020",
+    "aaha_senior",
+    "mcmillan_2024"
    ],
    "verifiedOn": "2026-12-24"
   },
@@ -1577,8 +1845,8 @@
     "de": "Wann mit dem Yorkie raus"
    },
    "look": "yorkie",
-   "version": 2,
-   "verifiedOn": "2026-12-24",
+   "version": 4,
+   "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
      "value": 30,
@@ -1613,12 +1881,9 @@
      ]
     },
     "flatFace": {
-     "value": false,
-     "evidence": "chosen",
-     "sources": [
-      "hall_2020"
-     ],
-     "note": "Heat risk not raised in the study; one charity calls the breed flat-faced"
+     "value": null,
+     "evidence": "unverified",
+     "note": "A study of heat illness says nothing about the shape of the head. The owner fills in the breathing."
     },
     "sensitiveTrachea": {
      "value": true,
@@ -1630,15 +1895,23 @@
     },
     "coldFactor": {
      "value": 1.1,
-     "evidence": "estimate"
+     "evidence": "estimate",
+     "note": "Our estimate, not a validated factor of temperature or walking time."
     },
     "heatFactor": {
      "value": 0.8,
-     "evidence": "estimate"
+     "evidence": "estimate",
+     "note": "Our estimate, not a validated factor of temperature or walking time."
     },
     "seniorFromYears": {
-     "value": 10,
-     "evidence": "estimate"
+     "value": 9,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022",
+      "vetcompass_yorkie"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
    "sources": [
@@ -1646,7 +1919,9 @@
     "pdsa_yorkie",
     "hall_2020",
     "vetcompass_yorkie",
-    "cornell_trachea"
+    "cornell_trachea",
+    "aaha_senior",
+    "life_tables_2022"
    ]
   },
   {
@@ -1662,7 +1937,7 @@
     "de": "Wann mit dem Malteser raus"
    },
    "look": "maltese",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 30,
@@ -1714,11 +1989,12 @@
     },
     "sensitiveTrachea": {
      "value": true,
-     "evidence": "chosen",
+     "evidence": "source",
      "sources": [
+      "tvp_breed_respiratory",
       "kim_trachea_2024"
      ],
-     "note": "Largest group in a study of small dogs with tracheal collapse (34 of 110); that is not a proven predisposition. Only leads to the tip about a harness and to the question about a cough."
+     "note": "A clinical review names the breed. The 34 of 110 dogs in the study are cases, not a risk of the breed. Not a diagnosis."
     },
     "coldFactor": {
      "value": null,
@@ -1741,9 +2017,10 @@
     "rkc_standard_maltese",
     "pdsa_maltese",
     "boas_fourteen_breeds",
-    "kim_trachea_2024"
+    "kim_trachea_2024",
+    "tvp_breed_respiratory"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "chihuahua",
@@ -1758,7 +2035,7 @@
     "de": "Wann mit dem Chihuahua raus"
    },
    "look": "chihuahua",
-   "version": 2,
+   "version": 4,
    "traits": {
     "dailyMinutes": {
      "value": 30,
@@ -1819,7 +2096,7 @@
      "sources": [
       "petmd_breeds"
      ],
-     "note": "PetMD lists the breed among those that cannot tolerate cold: small, loses body heat rapidly. The number is ours, the same as for the Yorkshire Terrier."
+     "note": "PetMD lists the breed among those that cannot tolerate cold: small, loses body heat rapidly. The number is ours, the same as for the Yorkshire Terrier. Our estimate, not a validated factor of temperature or walking time."
     },
     "heatFactor": {
      "value": null,
@@ -1829,7 +2106,11 @@
     "seniorFromYears": {
      "value": null,
      "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "sources": [
+      "life_tables_2022",
+      "aaha_senior"
+     ],
+     "note": "Teng et al. report 7.91 years of life expectancy at birth for this UK cohort. The estimate is population-specific; no age threshold selected pending broader evidence."
     }
    },
    "sources": [
@@ -1838,9 +2119,11 @@
     "pdsa_chihuahua",
     "boas_fourteen_breeds",
     "vca_trachea",
-    "petmd_breeds"
+    "petmd_breeds",
+    "life_tables_2022",
+    "aaha_senior"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "shih_tzu",
@@ -1855,7 +2138,7 @@
     "de": "Wann mit dem Shih Tzu raus"
    },
    "look": "shih_tzu",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1880,7 +2163,7 @@
      "sources": [
       "rkc_standard_shih_tzu"
      ],
-     "note": "Breed standard describes the coat in words; no validated thermal density established."
+     "note": "The standard asks for a dense outer coat but only a moderate undercoat, so the coat is not called thick."
     },
     "undercoat": {
      "value": true,
@@ -1924,9 +2207,13 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 8,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "Conservative estimate: floor(0.75 × 11.05 years, UK population estimate). Not a validated cutoff for an individual."
     }
    },
    "sources": [
@@ -1934,9 +2221,11 @@
     "rkc_standard_shih_tzu",
     "pdsa_shih_tzu",
     "boas_fourteen_breeds",
-    "vca_trachea"
+    "vca_trachea",
+    "aaha_senior",
+    "life_tables_2022"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "akita_inu",
@@ -1951,7 +2240,7 @@
     "de": "Wann mit dem Akita raus"
    },
    "look": "akita",
-   "version": 2,
+   "version": 5,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -1969,12 +2258,12 @@
      ]
     },
     "density": {
-     "value": null,
-     "evidence": "unverified",
+     "value": "THICK",
+     "evidence": "source",
      "sources": [
       "rkc_standard_akita_inu"
      ],
-     "note": "Breed standard describes the coat in words; no validated thermal density established."
+     "note": "Breed standard explicitly describes dense coat or dense undercoat; individual coat condition may vary. No thermal coefficient is inferred."
     },
     "undercoat": {
      "value": true,
@@ -2008,12 +2297,15 @@
       "rkc_standard_akita_inu",
       "purdue_cold"
      ],
-     "note": "Soft and dense undercoat (RKC); thick coats reduce the loss of heat (Purdue). No source gives a number for the breed, so this careful one is ours."
+     "note": "Soft and dense undercoat (RKC); thick coats reduce the loss of heat (Purdue). No source gives a number for the breed, so this careful one is ours. Our estimate, not a validated factor of temperature or walking time."
     },
     "heatFactor": {
      "value": null,
      "evidence": "unverified",
-     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+     "sources": [
+      "anicom_2024"
+     ],
+     "note": "Among the ten breeds with the highest share of heatstroke claims at a Japanese insurer (above the average of all dogs). Do not make the heat milder."
     },
     "seniorFromYears": {
      "value": null,
@@ -2024,9 +2316,10 @@
    "sources": [
     "rkc_akita_inu",
     "rkc_standard_akita_inu",
-    "purdue_cold"
+    "purdue_cold",
+    "anicom_2024"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "whippet",
@@ -2041,7 +2334,7 @@
     "de": "Wann mit dem Whippet raus"
    },
    "look": "whippet",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -2106,7 +2399,7 @@
       "pdsa_whippet",
       "petmd_breeds"
      ],
-     "note": "Both sources say that the breed feels the cold; the number is ours, the same as for the Yorkshire Terrier."
+     "note": "Both sources say that the breed feels the cold; the number is ours, the same as for the Yorkshire Terrier. Our estimate, not a validated factor of temperature or walking time."
     },
     "heatFactor": {
      "value": null,
@@ -2140,7 +2433,7 @@
     "de": "Wann mit dem Staffie raus"
    },
    "look": "staffie",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -2208,18 +2501,24 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 8,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "Conservative estimate: floor(0.75 × 11.33 years, UK population estimate). Not a validated cutoff for an individual."
     }
    },
    "sources": [
     "rkc_staffordshire_bull_terrier",
     "rkc_standard_staffordshire_bull_terrier",
     "pdsa_staffordshire_bull_terrier",
-    "boas_fourteen_breeds"
+    "boas_fourteen_breeds",
+    "aaha_senior",
+    "life_tables_2022"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "jack_russell_terrier",
@@ -2234,7 +2533,7 @@
     "de": "Wann mit dem Jack Russell raus"
    },
    "look": "jack_russell",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -2302,15 +2601,21 @@
     "seniorFromYears": {
      "value": null,
      "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "sources": [
+      "life_tables_2022",
+      "aaha_senior"
+     ],
+     "note": "Teng et al. report 12.72 years of life expectancy at birth. A calculated threshold of nine years would delay the default eight-year precaution; keep default pending review."
     }
    },
    "sources": [
     "rkc_jack_russell_terrier",
     "rkc_standard_jack_russell_terrier",
-    "pdsa_jack_russell_terrier"
+    "pdsa_jack_russell_terrier",
+    "life_tables_2022",
+    "aaha_senior"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "pug",
@@ -2325,7 +2630,7 @@
     "de": "Wann mit dem Mops raus"
    },
    "look": "pug",
-   "version": 1,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 45,
@@ -2377,9 +2682,12 @@
      "note": "PDSA: a severely flat-faced breed with a higher risk of heatstroke."
     },
     "sensitiveTrachea": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "No breed-specific flag established; rely on symptom/diagnosis input."
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "tvp_tracheal_collapse"
+     ],
+     "note": "Commonly affected, mostly in the chest and lower airways. A susceptibility of the breed, not a diagnosis."
     },
     "coldFactor": {
      "value": null,
@@ -2389,20 +2697,31 @@
     "heatFactor": {
      "value": null,
      "evidence": "unverified",
-     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+     "sources": [
+      "rvc_heat_risk_review"
+     ],
+     "note": "RVC reports increased heat-related illness risk relative to Labrador Retriever. No validated multiplier; retain strict general precaution."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 8,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "mcmillan_2024_correction"
+     ],
+     "note": "Calculated as 0.75 × 11.6 years (McMillan et al. 2024) and rounded down; the same source as for the French Bulldog and the Bulldog. The life tables give only 7.65 years at birth, so the sources differ a lot. A vet should review it."
     }
    },
    "sources": [
     "rkc_pug",
     "rkc_standard_pug",
-    "pdsa_pug"
+    "pdsa_pug",
+    "aaha_senior",
+    "mcmillan_2024_correction",
+    "rvc_heat_risk_review",
+    "tvp_tracheal_collapse"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "boxer",
@@ -2417,7 +2736,7 @@
     "de": "Wann mit dem Boxer raus"
    },
    "look": "boxer",
-   "version": 1,
+   "version": 2,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -2485,16 +2804,22 @@
      "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
     },
     "seniorFromYears": {
-     "value": null,
-     "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
    "sources": [
     "rkc_boxer",
     "rkc_standard_boxer",
     "pdsa_boxer",
-    "boas_fourteen_breeds"
+    "boas_fourteen_breeds",
+    "aaha_senior",
+    "life_tables_2022"
    ],
    "verifiedOn": "2026-12-24"
   },
@@ -2511,7 +2836,7 @@
     "de": "Wann mit dem Husky raus"
    },
    "look": "husky",
-   "version": 1,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -2575,7 +2900,7 @@
       "petmd_cold",
       "purdue_cold"
      ],
-     "note": "PetMD names the breed among the most cold-tolerant; Purdue gives it a critical temperature below 0 °C against about 15 °C in some short-haired dogs. The number is our careful estimate."
+     "note": "PetMD names the breed among the most cold-tolerant; Purdue gives it a critical temperature below 0 °C against about 15 °C in some short-haired dogs. The number is our careful estimate. Our estimate, not a validated factor of temperature or walking time."
     },
     "heatFactor": {
      "value": null,
@@ -2585,7 +2910,10 @@
     "seniorFromYears": {
      "value": null,
      "evidence": "unverified",
-     "note": "Age and health should be individualized; no verified age boundary selected."
+     "sources": [
+      "life_tables_2022"
+     ],
+     "note": "Teng et al. table reports a group labeled Husky, not explicitly Siberian Husky. No breed-specific age threshold selected."
     }
    },
    "sources": [
@@ -2593,9 +2921,928 @@
     "rkc_standard_siberian_husky",
     "pdsa_siberian_husky",
     "petmd_cold",
-    "purdue_cold"
+    "purdue_cold",
+    "life_tables_2022"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
+  },
+  {
+   "id": "border_collie",
+   "names": {
+    "sk": "Border kólia",
+    "en": "Border Collie",
+    "de": "Border Collie"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť border kóliu",
+    "en": "When to walk a Border Collie",
+    "de": "Wann mit dem Border Collie raus"
+   },
+   "look": "border_collie",
+   "version": 1,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 120,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_border_collie",
+      "pdsa_border_collie"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_border_collie"
+     ],
+     "note": "The standard distinguishes smooth and moderately long coat varieties; use individual coat."
+    },
+    "density": {
+     "value": "THICK",
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_border_collie"
+     ],
+     "note": "Both coat varieties have dense topcoat and undercoat."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_border_collie"
+     ]
+    },
+    "size": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_border_collie",
+      "pdsa_border_collie"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "life_tables_2022",
+      "mcmillan_2024_correction",
+      "aaha_senior"
+     ],
+     "note": "Teng and McMillan give population lifespans of 12.10 and 13.1 years; calculated nine years would delay the general eight-year precaution."
+    }
+   },
+   "sources": [
+    "rkc_border_collie",
+    "pdsa_border_collie",
+    "rkc_standard_border_collie",
+    "life_tables_2022",
+    "mcmillan_2024_correction",
+    "aaha_senior"
+   ]
+  },
+  {
+   "id": "english_cocker_spaniel",
+   "names": {
+    "sk": "Anglický kokeršpaniel",
+    "en": "English Cocker Spaniel",
+    "de": "Englischer Cocker Spaniel"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť kokra",
+    "en": "When to walk a Cocker",
+    "de": "Wann mit dem Cocker raus"
+   },
+   "look": "english_cocker_spaniel",
+   "version": 2,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 60,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_english_cocker_spaniel",
+      "pdsa_english_cocker_spaniel"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_english_cocker_spaniel",
+      "pdsa_english_cocker_spaniel"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "undercoat": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "size": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_english_cocker_spaniel",
+      "pdsa_english_cocker_spaniel"
+     ],
+     "note": "RKC calls the Cocker small and PDSA medium; no size class selected."
+    },
+    "flatFace": {
+     "value": false,
+     "evidence": "source",
+     "sources": [
+      "fci_english_cocker_spaniel"
+     ],
+     "note": "The stop is midway between nose and occiput. Shape of the head in the breed standard. It does not mean that a dog breathes without trouble."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": 8,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "Conservative estimate: floor(0.75 × 11.31 years, UK population estimate). Not a validated cutoff for an individual."
+    }
+   },
+   "sources": [
+    "rkc_english_cocker_spaniel",
+    "pdsa_english_cocker_spaniel",
+    "aaha_senior",
+    "life_tables_2022",
+    "fci_english_cocker_spaniel"
+   ]
+  },
+  {
+   "id": "bichon_frise",
+   "names": {
+    "sk": "Bišónik",
+    "en": "Bichon Frise",
+    "de": "Bichon Frisé"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť bišónika",
+    "en": "When to walk a Bichon",
+    "de": "Wann mit dem Bichon raus"
+   },
+   "look": "bichon_frise",
+   "version": 2,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 30,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_bichon_frise",
+      "pdsa_bichon_frise"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_bichon_frise",
+      "pdsa_bichon_frise"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "fci_bichon_frise"
+     ],
+     "note": "Breed standard: a soft and dense undercoat. One dog may differ, also by its cut."
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_bichon_frise",
+      "pdsa_bichon_frise"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    }
+   },
+   "sources": [
+    "rkc_bichon_frise",
+    "pdsa_bichon_frise",
+    "rkc_standard_bichon_frise",
+    "fci_bichon_frise"
+   ]
+  },
+  {
+   "id": "pomeranian",
+   "names": {
+    "sk": "Pomeranian",
+    "en": "Pomeranian",
+    "de": "Zwergspitz"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť pomeraniana",
+    "en": "When to walk a Pomeranian",
+    "de": "Wann mit dem Zwergspitz raus"
+   },
+   "look": "pomeranian",
+   "version": 1,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 30,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_pomeranian",
+      "pdsa_pomeranian"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "LONG",
+     "evidence": "chosen",
+     "sources": [
+      "rkc_standard_pomeranian",
+      "akc_standard_pomeranian"
+     ],
+     "note": "Standard describes long outer coat; catalogue uses medium. Classification follows the breed standard."
+    },
+    "density": {
+     "value": "THICK",
+     "evidence": "source",
+     "sources": [
+      "akc_standard_pomeranian",
+      "rkc_standard_pomeranian"
+     ],
+     "note": "The breed has a dense undercoat and abundant outer coat."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_pomeranian",
+      "akc_standard_pomeranian"
+     ]
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_pomeranian",
+      "pdsa_pomeranian"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "boas_fourteen_breeds"
+     ],
+     "note": "Mild risk in the Cambridge study, none of its 51 dogs was clinically affected. The owner fills in the breathing."
+    },
+    "sensitiveTrachea": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "pdsa_pomeranian",
+      "cornell_trachea"
+     ],
+     "note": "Breed susceptibility only; not a diagnosis."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    }
+   },
+   "sources": [
+    "rkc_pomeranian",
+    "pdsa_pomeranian",
+    "rkc_standard_pomeranian",
+    "akc_standard_pomeranian",
+    "boas_fourteen_breeds",
+    "cornell_trachea"
+   ]
+  },
+  {
+   "id": "dobermann",
+   "names": {
+    "sk": "Doberman",
+    "en": "Dobermann",
+    "de": "Dobermann"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť dobermana",
+    "en": "When to walk a Dobermann",
+    "de": "Wann mit dem Dobermann raus"
+   },
+   "look": "dobermann",
+   "version": 2,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 120,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_dobermann",
+      "pdsa_dobermann"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "SHORT",
+     "evidence": "source",
+     "sources": [
+      "rkc_dobermann",
+      "pdsa_dobermann"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "undercoat": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_dobermann"
+     ],
+     "note": "Standard permits an imperceptible undercoat on the neck; its presence varies."
+    },
+    "size": {
+     "value": "LARGE",
+     "evidence": "source",
+     "sources": [
+      "rkc_dobermann",
+      "pdsa_dobermann"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": 1.1,
+     "evidence": "estimate",
+     "sources": [
+      "pdsa_dobermann"
+     ],
+     "note": "PDSA calls the breed very sensitive to the cold. The number is ours, the same as for the Whippet. Our estimate, not a validated factor of temperature or walking time."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    }
+   },
+   "sources": [
+    "rkc_dobermann",
+    "pdsa_dobermann",
+    "rkc_standard_dobermann"
+   ]
+  },
+  {
+   "id": "slovak_cuvac",
+   "names": {
+    "sk": "Slovenský čuvač",
+    "en": "Slovak Cuvac",
+    "de": "Slowakischer Tschuvatsch"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť čuvača",
+    "en": "When to walk a Cuvac",
+    "de": "Wann mit dem Tschuvatsch raus"
+   },
+   "look": "slovak_cuvac",
+   "version": 1,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "fci_slovak_cuvac",
+      "ukc_slovak_cuvac"
+     ],
+     "note": "FCI and UKC standards establish working background but no reliable daily minute target; use default rather than invent a figure."
+    },
+    "coat": {
+     "value": "LONG",
+     "evidence": "source",
+     "sources": [
+      "fci_slovak_cuvac",
+      "ukc_slovak_cuvac"
+     ],
+     "note": "FCI describes 5–15 cm topcoat."
+    },
+    "density": {
+     "value": "THICK",
+     "evidence": "source",
+     "sources": [
+      "fci_slovak_cuvac",
+      "ukc_slovak_cuvac"
+     ]
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "fci_slovak_cuvac",
+      "ukc_slovak_cuvac"
+     ]
+    },
+    "size": {
+     "value": "LARGE",
+     "evidence": "chosen",
+     "sources": [
+      "fci_slovak_cuvac"
+     ],
+     "note": "Size category chosen from adult heights and weights in the standard."
+    },
+    "flatFace": {
+     "value": false,
+     "evidence": "source",
+     "sources": [
+      "fci_slovak_cuvac"
+     ],
+     "note": "Standard gives a facial region nearly half the total head length."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    }
+   },
+   "sources": [
+    "fci_slovak_cuvac",
+    "ukc_slovak_cuvac"
+   ]
+  },
+  {
+   "id": "cavalier_king_charles_spaniel",
+   "names": {
+    "sk": "Cavalier King Charles španiel",
+    "en": "Cavalier King Charles Spaniel",
+    "de": "Cavalier King Charles Spaniel"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť kavaliera",
+    "en": "When to walk a Cavalier",
+    "de": "Wann mit dem Cavalier raus"
+   },
+   "look": "cavalier_king_charles_spaniel",
+   "version": 1,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 60,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_cavalier_king_charles_spaniel",
+      "pdsa_cavalier_king_charles_spaniel"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_cavalier_king_charles_spaniel",
+      "pdsa_cavalier_king_charles_spaniel"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "undercoat": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_cavalier_king_charles_spaniel",
+      "pdsa_cavalier_king_charles_spaniel"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "boas_fourteen_breeds"
+     ],
+     "note": "Cambridge study includes Cavalier King Charles Spaniel in a mild BOAS-risk group; morphology and clinical signs vary."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rvc_heat_risk_review"
+     ],
+     "note": "RVC reports higher heat-related illness risk versus Labrador Retriever; no tested multiplier."
+    },
+    "seniorFromYears": {
+     "value": 7,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "life_tables_2022"
+     ],
+     "note": "Conservative estimate: floor(0.75 × 10.45 years, UK population estimate). Not a validated cutoff for an individual."
+    }
+   },
+   "sources": [
+    "rkc_cavalier_king_charles_spaniel",
+    "pdsa_cavalier_king_charles_spaniel",
+    "boas_fourteen_breeds",
+    "rvc_heat_risk_review",
+    "aaha_senior",
+    "life_tables_2022"
+   ]
+  },
+  {
+   "id": "australian_shepherd",
+   "names": {
+    "sk": "Austrálsky ovčiak",
+    "en": "Australian Shepherd",
+    "de": "Australian Shepherd"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť austrálskeho ovčiaka",
+    "en": "When to walk an Aussie",
+    "de": "Wann mit dem Aussie raus"
+   },
+   "look": "australian_shepherd",
+   "version": 1,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 120,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_australian_shepherd",
+      "pdsa_australian_shepherd"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_australian_shepherd",
+      "pdsa_australian_shepherd"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_australian_shepherd"
+     ]
+    },
+    "size": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_australian_shepherd",
+      "pdsa_australian_shepherd"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    }
+   },
+   "sources": [
+    "rkc_australian_shepherd",
+    "pdsa_australian_shepherd",
+    "rkc_standard_australian_shepherd"
+   ]
+  },
+  {
+   "id": "bernese_mountain_dog",
+   "names": {
+    "sk": "Bernský salašnícky pes",
+    "en": "Bernese Mountain Dog",
+    "de": "Berner Sennenhund"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť salašníckeho psa",
+    "en": "When to walk a Bernese",
+    "de": "Wann mit dem Berner raus"
+   },
+   "look": "bernese_mountain_dog",
+   "version": 2,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 60,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_bernese_mountain_dog"
+     ],
+     "note": "RKC gives up to one hour a day as general guidance; selected upper endpoint as editable whole-day goal, not single walk."
+    },
+    "coat": {
+     "value": "LONG",
+     "evidence": "chosen",
+     "sources": [
+      "rkc_standard_bernese_mountain_dog"
+     ],
+     "note": "Standard describes long coat whereas catalogue labels medium; chose standard."
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "fci_bernese_illustrated"
+     ],
+     "note": "Illustrated standard: a long top coat and an undercoat must be present."
+    },
+    "size": {
+     "value": "LARGE",
+     "evidence": "source",
+     "sources": [
+      "rkc_bernese_mountain_dog"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": 6,
+     "evidence": "estimate",
+     "sources": [
+      "aaha_senior",
+      "bernese_switzerland_2016",
+      "rkc_bernese_mountain_dog"
+     ],
+     "note": "AAHA: senior is the last 25 % of the estimated lifespan. 0.75 × 8.4 years, the median of 389 Swiss dogs, rounded down. RKC says under 10 years. A vet should review it."
+    }
+   },
+   "sources": [
+    "rkc_bernese_mountain_dog",
+    "rkc_standard_bernese_mountain_dog",
+    "aaha_senior",
+    "bernese_switzerland_2016",
+    "fci_bernese_illustrated"
+   ]
+  },
+  {
+   "id": "miniature_schnauzer",
+   "names": {
+    "sk": "Malý bradáč",
+    "en": "Miniature Schnauzer",
+    "de": "Zwergschnauzer"
+   },
+   "guideTitle": {
+    "sk": "Kedy venčiť malého bradáča",
+    "en": "When to walk a Mini Schnauzer",
+    "de": "Wann mit dem Zwergschnauzer raus"
+   },
+   "look": "miniature_schnauzer",
+   "version": 1,
+   "verifiedOn": "2026-12-26",
+   "traits": {
+    "dailyMinutes": {
+     "value": 60,
+     "evidence": "chosen",
+     "sources": [
+      "rkc_miniature_schnauzer",
+      "pdsa_miniature_schnauzer"
+     ],
+     "note": "Daily activity of a healthy adult, divided into shorter sessions as appropriate; not a single-walk target."
+    },
+    "coat": {
+     "value": "MEDIUM",
+     "evidence": "source",
+     "sources": [
+      "rkc_miniature_schnauzer",
+      "pdsa_miniature_schnauzer"
+     ]
+    },
+    "density": {
+     "value": null,
+     "evidence": "unverified",
+     "sources": [
+      "rkc_standard_miniature_schnauzer"
+     ],
+     "note": "The standard asks for a dense undercoat and a short coat. Pet dogs are usually clipped, so the coat is not called thick."
+    },
+    "undercoat": {
+     "value": true,
+     "evidence": "source",
+     "sources": [
+      "rkc_standard_miniature_schnauzer"
+     ]
+    },
+    "size": {
+     "value": "SMALL",
+     "evidence": "source",
+     "sources": [
+      "rkc_miniature_schnauzer",
+      "pdsa_miniature_schnauzer"
+     ]
+    },
+    "flatFace": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "sensitiveTrachea": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "coldFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "heatFactor": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    },
+    "seniorFromYears": {
+     "value": null,
+     "evidence": "unverified",
+     "note": "No specific verified value selected."
+    }
+   },
+   "sources": [
+    "rkc_miniature_schnauzer",
+    "pdsa_miniature_schnauzer",
+    "rkc_standard_miniature_schnauzer"
+   ]
   }
  ]
 }
