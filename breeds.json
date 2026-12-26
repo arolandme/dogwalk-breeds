@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 11,
+ "dataVersion": 12,
  "published": "2026-12-26",
  "general": [
   "pdsa_exercise",
@@ -14,7 +14,8 @@
   "purdue_cold",
   "tufts_tacc",
   "avma_walk_weather",
-  "cambridge_boas_general"
+  "cambridge_boas_general",
+  "cambridge_boas_signs"
  ],
  "selection": {
   "region": "United States",
@@ -581,6 +582,14 @@
   "fci_bernese_illustrated": {
    "title": "FCI – Illustrated standard 45, Bernese Mountain Dog (Swiss club, 2020)",
    "url": "https://www.fci.be/Nomenclature/Education/045g02-PRE-en.pdf"
+  },
+  "rfgs_2026": {
+   "title": "Ilska et al. 2026 – Respiratory function of Bulldogs, French Bulldogs and Pugs",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0348023"
+  },
+  "cambridge_boas_signs": {
+   "title": "University of Cambridge – BOAS: recognition and diagnosis",
+   "url": "https://www.vet.cam.ac.uk/boas/about-boas/recognition-diagnosis"
   }
  },
  "breeds": [
@@ -597,7 +606,7 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "frenchie",
-   "version": 4,
+   "version": 5,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -644,8 +653,10 @@
      "evidence": "source",
      "sources": [
       "hall_2020",
-      "cambridge_boas"
-     ]
+      "cambridge_boas",
+      "rfgs_2026"
+     ],
+     "note": "15.6 % of 1,917 grades from voluntary tests were clinically affected by BOAS; the tested dogs do not stand for the whole breed."
     },
     "sensitiveTrachea": {
      "value": null,
@@ -682,7 +693,8 @@
     "petmd_breeds",
     "aaha_senior",
     "mcmillan_2024",
-    "fci_french_bulldog"
+    "fci_french_bulldog",
+    "rfgs_2026"
    ]
   },
   {
@@ -1716,7 +1728,7 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "bulldog",
-   "version": 5,
+   "version": 6,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1767,9 +1779,10 @@
      "value": true,
      "evidence": "source",
      "sources": [
-      "cambridge_boas_general"
+      "cambridge_boas_general",
+      "rfgs_2026"
      ],
-     "note": "Brachycephalic predisposition; does not diagnose an individual."
+     "note": "Brachycephalic predisposition; does not diagnose an individual. 18.9 % of 1,474 grades from voluntary tests were clinically affected by BOAS; the tested dogs do not stand for the whole breed."
     },
     "sensitiveTrachea": {
      "value": null,
@@ -1824,9 +1837,10 @@
     "hall_2020",
     "hall_exertional_2020",
     "aaha_senior",
-    "mcmillan_2024"
+    "mcmillan_2024",
+    "rfgs_2026"
    ],
-   "verifiedOn": "2026-12-24"
+   "verifiedOn": "2026-12-26"
   },
   {
    "id": "yorkshire_terrier",
@@ -2433,7 +2447,7 @@
     "de": "Wann mit dem Staffie raus"
    },
    "look": "staffie",
-   "version": 2,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -2498,7 +2512,10 @@
     "heatFactor": {
      "value": null,
      "evidence": "unverified",
-     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers."
+     "note": "Do not convert epidemiological odds ratios to temperature or walk-duration multipliers. Higher odds of heat illness from exertion than the Labrador Retriever: 1.56 (1.09-2.22). Odds are no factor of temperature, so the strict general value stays.",
+     "sources": [
+      "hall_exertional_2020"
+     ]
     },
     "seniorFromYears": {
      "value": 8,
@@ -2516,7 +2533,8 @@
     "pdsa_staffordshire_bull_terrier",
     "boas_fourteen_breeds",
     "aaha_senior",
-    "life_tables_2022"
+    "life_tables_2022",
+    "hall_exertional_2020"
    ],
    "verifiedOn": "2026-12-26"
   },
@@ -2630,7 +2648,7 @@
     "de": "Wann mit dem Mops raus"
    },
    "look": "pug",
-   "version": 3,
+   "version": 4,
    "traits": {
     "dailyMinutes": {
      "value": 45,
@@ -2677,9 +2695,10 @@
      "value": true,
      "evidence": "source",
      "sources": [
-      "pdsa_pug"
+      "pdsa_pug",
+      "rfgs_2026"
      ],
-     "note": "PDSA: a severely flat-faced breed with a higher risk of heatstroke."
+     "note": "PDSA: a severely flat-faced breed with a higher risk of heatstroke. 19.8 % of 900 grades from voluntary tests were clinically affected by BOAS; the tested dogs do not stand for the whole breed."
     },
     "sensitiveTrachea": {
      "value": true,
@@ -2719,7 +2738,8 @@
     "aaha_senior",
     "mcmillan_2024_correction",
     "rvc_heat_risk_review",
-    "tvp_tracheal_collapse"
+    "tvp_tracheal_collapse",
+    "rfgs_2026"
    ],
    "verifiedOn": "2026-12-26"
   },
@@ -3497,7 +3517,7 @@
     "de": "Wann mit dem Cavalier raus"
    },
    "look": "cavalier_king_charles_spaniel",
-   "version": 1,
+   "version": 2,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -3557,9 +3577,10 @@
      "value": null,
      "evidence": "unverified",
      "sources": [
-      "rvc_heat_risk_review"
+      "rvc_heat_risk_review",
+      "hall_exertional_2020"
      ],
-     "note": "RVC reports higher heat-related illness risk versus Labrador Retriever; no tested multiplier."
+     "note": "RVC reports higher heat-related illness risk versus Labrador Retriever; no tested multiplier. Higher odds of heat illness from exertion than the Labrador Retriever: 1.69 (1.06-2.67). Odds are no factor of temperature, so the strict general value stays."
     },
     "seniorFromYears": {
      "value": 7,
@@ -3577,7 +3598,8 @@
     "boas_fourteen_breeds",
     "rvc_heat_risk_review",
     "aaha_senior",
-    "life_tables_2022"
+    "life_tables_2022",
+    "hall_exertional_2020"
    ]
   },
   {
