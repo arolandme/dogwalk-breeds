@@ -29,7 +29,7 @@ Every service the phone connects to sees your IP address. The connection is alwa
 | [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Newer breed data are downloaded once a week. Nothing about you or your dog is sent. |
 | [Google Forms](https://policies.google.com/privacy) | An idea that you write and send yourself, its kind and the app version. Your e-mail only if you fill it in. |
 
-A backup, an export or a picture of a walk goes only where you send it, for example to Google Drive. The picture for sharing leaves out the first and last 200 metres of the route. A backup and a GPX file hold the whole route.
+A backup, an export or a picture of a walk goes only where you send it, for example to Google Drive. The picture for sharing shows only the shape of the route, without streets. It leaves out the route within 200 metres of the start and the end of the walk. You can turn this off in Settings, and then the picture shows the whole route. A backup and a GPX file hold the whole route.
 
 I do not sell your data or give it to anyone for advertising.
 

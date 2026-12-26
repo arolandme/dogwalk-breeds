@@ -29,7 +29,7 @@ Každá služba, ku ktorej sa telefón pripojí, vidí vašu IP adresu. Spojenie
 | [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Raz za týždeň sa stiahnu novšie údaje o plemenách. Nič o vás ani o psíkovi sa neposiela. |
 | [Google Forms](https://policies.google.com/privacy) | Nápad, ktorý sami napíšete a odošlete, jeho druh a verzia appky. E-mail len vtedy, keď ho vyplníte. |
 
-Zálohu, export alebo obrázok prechádzky appka odovzdá len tam, kam ich sami pošlete, napríklad na Google Drive. Z obrázka na zdieľanie je vynechaných prvých a posledných 200 metrov trasy. V zálohe a v súbore GPX je trasa celá.
+Zálohu, export alebo obrázok prechádzky appka odovzdá len tam, kam ich sami pošlete, napríklad na Google Drive. Na obrázku na zdieľanie je iba tvar trasy, bez ulíc. Trasa do 200 metrov od začiatku a od konca prechádzky je vynechaná. V Nastaveniach to môžete vypnúť a na obrázku potom bude celá trasa. V zálohe a v súbore GPX je trasa celá.
 
 Údaje nepredávam a nikomu ich neposkytujem na reklamu.
 
