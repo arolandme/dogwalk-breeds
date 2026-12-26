@@ -557,6 +557,30 @@
     "rkc_standard_miniature_schnauzer": {
       "title": "Royal Kennel Club – Miniature Schnauzer breed standard",
       "url": "https://www.royalkennelclub.com/breed-standards/utility/miniature-schnauzer/"
+    },
+    "efsa_thermal_2023": {
+      "title": "EFSA 2023 – Scientific and technical assistance on welfare aspects related to housing and health of cats and dogs in commercial breeding establishments",
+      "url": "https://doi.org/10.2903/j.efsa.2023.8213"
+    },
+    "cornell_winter": {
+      "title": "Cornell University College of Veterinary Medicine – Winter safety tips",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/health-info/winter-safety-tips"
+    },
+    "tvp_tracheal_collapse": {
+      "title": "Today's Veterinary Practice – Tracheal Collapse",
+      "url": "https://todaysveterinarypractice.com/respiratory-medicine/tracheal-collapse"
+    },
+    "tvp_breed_respiratory": {
+      "title": "Today's Veterinary Practice – Breed-Specific Respiratory Disease In Dogs: From Bulldogs To Terriers",
+      "url": "https://todaysveterinarypractice.com/respiratory-medicine/breed-specific-respiratory-disease-dogs-bulldogs-terriers/"
+    },
+    "tomlinson_boas_2026_doi": {
+      "title": "Tomlinson et al. 2026 – BOAS across fourteen brachycephalic dog breeds",
+      "url": "https://doi.org/10.1371/journal.pone.0340604"
+    },
+    "kim_trachea_2024_doi": {
+      "title": "Kim et al. 2024 – A retrospective study of tracheal collapse in small-breed dogs: 110 cases (2022–2024)",
+      "url": "https://doi.org/10.3389/fvets.2024.1448249"
     }
   },
   "breeds": [
@@ -573,8 +597,8 @@
         "de": "Wann mit der Bulldogge raus"
       },
       "look": "frenchie",
-      "version": 3,
-      "verifiedOn": "2026-12-24",
+      "version": 4,
+      "verifiedOn": "2026-12-26",
       "traits": {
         "dailyMinutes": {
           "value": 60,
@@ -620,16 +644,19 @@
           ]
         },
         "sensitiveTrachea": {
-          "value": false,
-          "evidence": "estimate"
+          "value": null,
+          "evidence": "unverified",
+          "note": "Previous false estimate removed: no reliable negative breed-level evidence. BOAS is distinct from tracheal collapse; not evidence of absence. Individual diagnosis and respiratory symptoms take precedence."
         },
         "coldFactor": {
           "value": 1,
-          "evidence": "estimate"
+          "evidence": "estimate",
+          "note": "Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "heatFactor": {
           "value": 1,
-          "evidence": "estimate"
+          "evidence": "estimate",
+          "note": "Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "seniorFromYears": {
           "value": 7,
@@ -1209,7 +1236,7 @@
         "de": "Wann mit dem Pudel raus"
       },
       "look": "poodle",
-      "version": 1,
+      "version": 2,
       "traits": {
         "dailyMinutes": {
           "value": 60,
@@ -1267,9 +1294,10 @@
           "value": null,
           "evidence": "unverified",
           "sources": [
-            "cornell_trachea"
+            "cornell_trachea",
+            "kim_trachea_2024_doi"
           ],
-          "note": "Source flags Toy Poodle specifically; generic poodle ranking spans sizes."
+          "note": "Source flags Toy Poodle specifically; generic poodle ranking spans sizes. Retrospective case series: 17/110 diagnosed dogs labelled Poodle (size unspecified); not breed prevalence, does not justify a universal positive or negative flag."
         },
         "coldFactor": {
           "value": null,
@@ -1328,9 +1356,10 @@
         "rkc_standard_poodle",
         "cornell_trachea",
         "rkc_poodle_variant_1",
-        "rkc_poodle_variant_2"
+        "rkc_poodle_variant_2",
+        "kim_trachea_2024_doi"
       ],
-      "verifiedOn": "2026-12-23"
+      "verifiedOn": "2026-12-26"
     },
     {
       "id": "beagle",
@@ -1674,7 +1703,7 @@
         "de": "Wann mit der Bulldogge raus"
       },
       "look": "bulldog",
-      "version": 4,
+      "version": 5,
       "traits": {
         "dailyMinutes": {
           "value": 60,
@@ -1746,7 +1775,7 @@
             "hall_2020",
             "hall_exertional_2020"
           ],
-          "note": "Direction from two studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it."
+          "note": "Direction from two studies: higher odds of heat illness than the French Bulldog. The number is our estimate, not calculated from the odds. A vet should review it. Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "seniorFromYears": {
           "value": 7,
@@ -1784,7 +1813,7 @@
         "aaha_senior",
         "mcmillan_2024"
       ],
-      "verifiedOn": "2026-12-24"
+      "verifiedOn": "2026-12-26"
     },
     {
       "id": "yorkshire_terrier",
@@ -1803,8 +1832,8 @@
         "de": "Wann mit dem Yorkie raus"
       },
       "look": "yorkie",
-      "version": 3,
-      "verifiedOn": "2026-12-24",
+      "version": 4,
+      "verifiedOn": "2026-12-26",
       "traits": {
         "dailyMinutes": {
           "value": 30,
@@ -1856,11 +1885,13 @@
         },
         "coldFactor": {
           "value": 1.1,
-          "evidence": "estimate"
+          "evidence": "estimate",
+          "note": "Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "heatFactor": {
           "value": 0.8,
-          "evidence": "estimate"
+          "evidence": "estimate",
+          "note": "Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "seniorFromYears": {
           "value": 9,
@@ -1896,7 +1927,7 @@
         "de": "Wann mit dem Malteser raus"
       },
       "look": "maltese",
-      "version": 1,
+      "version": 2,
       "traits": {
         "dailyMinutes": {
           "value": 30,
@@ -1948,11 +1979,12 @@
         },
         "sensitiveTrachea": {
           "value": true,
-          "evidence": "chosen",
+          "evidence": "source",
           "sources": [
-            "kim_trachea_2024"
+            "tvp_breed_respiratory",
+            "kim_trachea_2024_doi"
           ],
-          "note": "Largest group in a study of small dogs with tracheal collapse (34 of 110); that is not a proven predisposition. Only leads to the tip about a harness and to the question about a cough."
+          "note": "Clinical review identifies Maltese among small breeds frequently affected. Kim's 34/110 affected cases are not a population prevalence or proof of relative risk."
         },
         "coldFactor": {
           "value": null,
@@ -1975,9 +2007,11 @@
         "rkc_standard_maltese",
         "pdsa_maltese",
         "boas_fourteen_breeds",
-        "kim_trachea_2024"
+        "kim_trachea_2024",
+        "tvp_breed_respiratory",
+        "kim_trachea_2024_doi"
       ],
-      "verifiedOn": "2026-12-24"
+      "verifiedOn": "2026-12-26"
     },
     {
       "id": "chihuahua",
@@ -1992,7 +2026,7 @@
         "de": "Wann mit dem Chihuahua raus"
       },
       "look": "chihuahua",
-      "version": 3,
+      "version": 4,
       "traits": {
         "dailyMinutes": {
           "value": 30,
@@ -2053,7 +2087,7 @@
           "sources": [
             "petmd_breeds"
           ],
-          "note": "PetMD lists the breed among those that cannot tolerate cold: small, loses body heat rapidly. The number is ours, the same as for the Yorkshire Terrier."
+          "note": "PetMD lists the breed among those that cannot tolerate cold: small, loses body heat rapidly. The number is ours, the same as for the Yorkshire Terrier. Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "heatFactor": {
           "value": null,
@@ -2198,7 +2232,7 @@
         "de": "Wann mit dem Akita raus"
       },
       "look": "akita",
-      "version": 4,
+      "version": 5,
       "traits": {
         "dailyMinutes": {
           "value": 120,
@@ -2255,7 +2289,7 @@
             "rkc_standard_akita_inu",
             "purdue_cold"
           ],
-          "note": "Soft and dense undercoat (RKC); thick coats reduce the loss of heat (Purdue). No source gives a number for the breed, so this careful one is ours."
+          "note": "Soft and dense undercoat (RKC); thick coats reduce the loss of heat (Purdue). No source gives a number for the breed, so this careful one is ours. Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "heatFactor": {
           "value": null,
@@ -2292,7 +2326,7 @@
         "de": "Wann mit dem Whippet raus"
       },
       "look": "whippet",
-      "version": 1,
+      "version": 2,
       "traits": {
         "dailyMinutes": {
           "value": 60,
@@ -2357,7 +2391,7 @@
             "pdsa_whippet",
             "petmd_breeds"
           ],
-          "note": "Both sources say that the breed feels the cold; the number is ours, the same as for the Yorkshire Terrier."
+          "note": "Both sources say that the breed feels the cold; the number is ours, the same as for the Yorkshire Terrier. Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "heatFactor": {
           "value": null,
@@ -2376,7 +2410,7 @@
         "pdsa_whippet",
         "petmd_breeds"
       ],
-      "verifiedOn": "2026-12-24"
+      "verifiedOn": "2026-12-26"
     },
     {
       "id": "staffordshire_bull_terrier",
@@ -2589,7 +2623,7 @@
         "de": "Wann mit dem Mops raus"
       },
       "look": "pug",
-      "version": 2,
+      "version": 3,
       "traits": {
         "dailyMinutes": {
           "value": 45,
@@ -2641,9 +2675,12 @@
           "note": "PDSA: a severely flat-faced breed with a higher risk of heatstroke."
         },
         "sensitiveTrachea": {
-          "value": null,
-          "evidence": "unverified",
-          "note": "No breed-specific flag established; rely on symptom/diagnosis input."
+          "value": true,
+          "evidence": "source",
+          "sources": [
+            "tvp_tracheal_collapse"
+          ],
+          "note": "Clinical review identifies Pugs as commonly affected by intrathoracic tracheal collapse and lower-airway disease. Breed flag is susceptibility, not diagnosis."
         },
         "coldFactor": {
           "value": null,
@@ -2674,7 +2711,8 @@
         "pdsa_pug",
         "avma_senior_2023",
         "mcmillan_2024_correction",
-        "rvc_heat_risk_review"
+        "rvc_heat_risk_review",
+        "tvp_tracheal_collapse"
       ],
       "verifiedOn": "2026-12-26"
     },
@@ -2791,7 +2829,7 @@
         "de": "Wann mit dem Husky raus"
       },
       "look": "husky",
-      "version": 2,
+      "version": 3,
       "traits": {
         "dailyMinutes": {
           "value": 120,
@@ -2855,7 +2893,7 @@
             "petmd_cold",
             "purdue_cold"
           ],
-          "note": "PetMD names the breed among the most cold-tolerant; Purdue gives it a critical temperature below 0 °C against about 15 °C in some short-haired dogs. The number is our careful estimate."
+          "note": "PetMD names the breed among the most cold-tolerant; Purdue gives it a critical temperature below 0 °C against about 15 °C in some short-haired dogs. The number is our careful estimate. Legacy estimate; not a scientifically validated temperature or walk-duration multiplier. Retain for algorithm review only; do not treat as calibrated. See thermal-airway-evidence.v10.json."
         },
         "heatFactor": {
           "value": null,
@@ -2980,7 +3018,7 @@
         "de": "Englischer Cocker Spaniel"
       },
       "look": "english_cocker_spaniel",
-      "version": 1,
+      "version": 2,
       "verifiedOn": "2026-12-26",
       "traits": {
         "dailyMinutes": {
@@ -3027,7 +3065,10 @@
         "sensitiveTrachea": {
           "value": null,
           "evidence": "unverified",
-          "note": "No specific verified value selected."
+          "note": "No specific verified value selected. Retrospective case series: 1/110 diagnosed dogs labelled Cocker Spaniel (subtype unspecified); not breed prevalence, does not justify a universal positive or negative flag.",
+          "sources": [
+            "kim_trachea_2024_doi"
+          ]
         },
         "coldFactor": {
           "value": null,
@@ -3053,7 +3094,8 @@
         "rkc_english_cocker_spaniel",
         "pdsa_english_cocker_spaniel",
         "avma_senior_2023",
-        "teng_2022_table3"
+        "teng_2022_table3",
+        "kim_trachea_2024_doi"
       ]
     },
     {
@@ -3064,7 +3106,7 @@
         "de": "Bichon Frisé"
       },
       "look": "bichon_frise",
-      "version": 1,
+      "version": 2,
       "verifiedOn": "2026-12-26",
       "traits": {
         "dailyMinutes": {
@@ -3110,7 +3152,10 @@
         "sensitiveTrachea": {
           "value": null,
           "evidence": "unverified",
-          "note": "No specific verified value selected."
+          "note": "No specific verified value selected. Retrospective case series: 5/110 diagnosed dogs labelled Bichon Frise; not breed prevalence, does not justify a universal positive or negative flag.",
+          "sources": [
+            "kim_trachea_2024_doi"
+          ]
         },
         "coldFactor": {
           "value": null,
@@ -3131,7 +3176,8 @@
       "sources": [
         "rkc_bichon_frise",
         "pdsa_bichon_frise",
-        "rkc_standard_bichon_frise"
+        "rkc_standard_bichon_frise",
+        "kim_trachea_2024_doi"
       ]
     },
     {
@@ -3652,7 +3698,7 @@
         "de": "Zwergschnauzer"
       },
       "look": "miniature_schnauzer",
-      "version": 1,
+      "version": 2,
       "verifiedOn": "2026-12-26",
       "traits": {
         "dailyMinutes": {
@@ -3703,7 +3749,10 @@
         "sensitiveTrachea": {
           "value": null,
           "evidence": "unverified",
-          "note": "No specific verified value selected."
+          "note": "No specific verified value selected. Retrospective case series: 2/110 diagnosed dogs labelled Schnauzer (subtype unspecified); not breed prevalence, does not justify a universal positive or negative flag.",
+          "sources": [
+            "kim_trachea_2024_doi"
+          ]
         },
         "coldFactor": {
           "value": null,
@@ -3724,7 +3773,8 @@
       "sources": [
         "rkc_miniature_schnauzer",
         "pdsa_miniature_schnauzer",
-        "rkc_standard_miniature_schnauzer"
+        "rkc_standard_miniature_schnauzer",
+        "kim_trachea_2024_doi"
       ]
     }
   ]
