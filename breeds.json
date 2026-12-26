@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 13,
+ "dataVersion": 14,
  "published": "2026-12-26",
  "general": [
   "pdsa_exercise",
@@ -15,7 +15,8 @@
   "tufts_tacc",
   "avma_walk_weather",
   "cambridge_boas_general",
-  "cambridge_boas_signs"
+  "cambridge_boas_signs",
+  "tufts_heart_exercise"
  ],
  "selection": {
   "region": "United States",
@@ -598,6 +599,30 @@
   "dvm360_dog_aging_2026": {
    "title": "dvm360, 7 December 2026 – Dog Aging Project analysis of longevity (secondary source)",
    "url": "https://www.dvm360.com/view/dog-aging-project-analysis-finds-where-people-live-longer-pets-do-a-well"
+  },
+  "cornell_dcm": {
+   "title": "Cornell University – dilated cardiomyopathy (DCM)",
+   "url": "https://www.vet.cornell.edu/hospitals/services/cardiology/canine-dilated-cardiomyopathy-dcm"
+  },
+  "birkegard_mmvd_2016": {
+   "title": "Birkegård et al. 2016 – Mitral valve disease in Cavalier King Charles Spaniels",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4913653"
+  },
+  "tufts_heart_exercise": {
+   "title": "Tufts University HeartSmart – reduced ability to exercise",
+   "url": "https://vet.tufts.edu/specialty-services/cardiology/heartsmart/heart-disease-symptoms/reduced-ability-exercise"
+  },
+  "umn_collapse": {
+   "title": "University of Minnesota – Border Collie Collapse",
+   "url": "https://vetmed.umn.edu/research/research-labs/canine-genetics-lab/canine-genetics-research/border-collie-collapse"
+  },
+  "usask_eic": {
+   "title": "University of Saskatchewan – exercise-induced collapse",
+   "url": "https://vmc.usask.ca/services/medicine-eic.php"
+  },
+  "cornell_ivdd": {
+   "title": "Cornell University – chondrodystrophy and disc disease (IVDD)",
+   "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/chondrodystrophy-and-intervertebral-disc-disease-cddyivdd"
   }
  },
  "breeds": [
@@ -614,7 +639,7 @@
     "de": "Wann mit der Bulldogge raus"
    },
    "look": "frenchie",
-   "version": 5,
+   "version": 6,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -691,6 +716,13 @@
      "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
+   "healthWatch": {
+    "spine": {
+     "sources": [
+      "cornell_ivdd"
+     ]
+    }
+   },
    "sources": [
     "rkc_frenchie",
     "pdsa_frenchie",
@@ -702,7 +734,8 @@
     "aaha_senior",
     "mcmillan_2024",
     "fci_french_bulldog",
-    "rfgs_2026"
+    "rfgs_2026",
+    "cornell_ivdd"
    ]
   },
   {
@@ -718,7 +751,7 @@
     "de": "Wann mit dem Labrador raus"
    },
    "look": "labrador",
-   "version": 3,
+   "version": 4,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -810,14 +843,24 @@
      }
     }
    },
+   "verifiedOn": "2026-12-26",
+   "healthWatch": {
+    "collapse": {
+     "sources": [
+      "umn_collapse",
+      "usask_eic"
+     ]
+    }
+   },
    "sources": [
     "rkc_labrador_retriever",
     "rkc_standard_labrador_retriever",
     "rvc_heat_risk_review",
     "aaha_senior",
-    "life_tables_2022"
-   ],
-   "verifiedOn": "2026-12-26"
+    "life_tables_2022",
+    "umn_collapse",
+    "usask_eic"
+   ]
   },
   {
    "id": "golden_retriever",
@@ -1074,7 +1117,7 @@
     "dachshund_miniature"
    ],
    "look": "dachshund",
-   "version": 2,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": null,
@@ -1239,14 +1282,22 @@
     ],
     "note": "Size and coat vary: standard, miniature and rabbit-size (FCI) and smooth, long, wire coats. PDSA distinguishes standard and miniature activity. Require user selection; do not infer thermal tolerance from generic breed."
    },
+   "verifiedOn": "2026-12-26",
+   "healthWatch": {
+    "spine": {
+     "sources": [
+      "cornell_ivdd"
+     ]
+    }
+   },
    "sources": [
     "rkc_dachshund",
     "pdsa_dachshund",
     "rkc_dachshund_variant_1",
     "rkc_dachshund_variant_2",
-    "rkc_dachshund_variant_3"
-   ],
-   "verifiedOn": "2026-12-24"
+    "rkc_dachshund_variant_3",
+    "cornell_ivdd"
+   ]
   },
   {
    "id": "poodle",
@@ -1397,7 +1448,7 @@
     "de": "Wann mit dem Beagle raus"
    },
    "look": "beagle",
-   "version": 4,
+   "version": 5,
    "traits": {
     "dailyMinutes": {
      "value": 60,
@@ -1494,15 +1545,23 @@
      }
     }
    },
+   "verifiedOn": "2026-12-26",
+   "healthWatch": {
+    "spine": {
+     "sources": [
+      "cornell_ivdd"
+     ]
+    }
+   },
    "sources": [
     "rkc_beagle",
     "pdsa_beagle",
     "rkc_standard_beagle",
     "aaha_senior",
     "life_tables_2022",
-    "fci_beagle"
-   ],
-   "verifiedOn": "2026-12-26"
+    "fci_beagle",
+    "cornell_ivdd"
+   ]
   },
   {
    "id": "rottweiler",
@@ -2764,7 +2823,7 @@
     "de": "Wann mit dem Boxer raus"
    },
    "look": "boxer",
-   "version": 2,
+   "version": 3,
    "traits": {
     "dailyMinutes": {
      "value": 120,
@@ -2841,15 +2900,23 @@
      "note": "AAHA: senior is the last 25 % of the estimated lifespan. Calculated from the lifespan in the source and rounded down. A vet should review it."
     }
    },
+   "verifiedOn": "2026-12-26",
+   "healthWatch": {
+    "heart": {
+     "sources": [
+      "cornell_dcm"
+     ]
+    }
+   },
    "sources": [
     "rkc_boxer",
     "rkc_standard_boxer",
     "pdsa_boxer",
     "boas_fourteen_breeds",
     "aaha_senior",
-    "life_tables_2022"
-   ],
-   "verifiedOn": "2026-12-24"
+    "life_tables_2022",
+    "cornell_dcm"
+   ]
   },
   {
    "id": "siberian_husky",
@@ -2967,7 +3034,7 @@
     "de": "Wann mit dem Border Collie raus"
    },
    "look": "border_collie",
-   "version": 1,
+   "version": 2,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -3041,13 +3108,21 @@
      "note": "Teng and McMillan give population lifespans of 12.10 and 13.1 years; calculated nine years would delay the general eight-year precaution."
     }
    },
+   "healthWatch": {
+    "collapse": {
+     "sources": [
+      "umn_collapse"
+     ]
+    }
+   },
    "sources": [
     "rkc_border_collie",
     "pdsa_border_collie",
     "rkc_standard_border_collie",
     "life_tables_2022",
     "mcmillan_2024_correction",
-    "aaha_senior"
+    "aaha_senior",
+    "umn_collapse"
    ]
   },
   {
@@ -3344,7 +3419,7 @@
     "de": "Wann mit dem Dobermann raus"
    },
    "look": "dobermann",
-   "version": 3,
+   "version": 4,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -3420,6 +3495,13 @@
      "note": "AAHA: senior is the last 25 % of the estimated lifespan. The sources disagree: 9.14 years at birth (owner survey, 2023), a median of 8.4 years (Dog Aging Project 2026, read only as reported by dvm360) and of 11.2 years (UK 2024). Conservative estimate from the two lower ones, rounded down. A vet should review it."
     }
    },
+   "healthWatch": {
+    "heart": {
+     "sources": [
+      "cornell_dcm"
+     ]
+    }
+   },
    "sources": [
     "rkc_dobermann",
     "pdsa_dobermann",
@@ -3427,7 +3509,8 @@
     "aaha_senior",
     "doberman_2023",
     "mcmillan_2024",
-    "dvm360_dog_aging_2026"
+    "dvm360_dog_aging_2026",
+    "cornell_dcm"
    ]
   },
   {
@@ -3535,7 +3618,7 @@
     "de": "Wann mit dem Cavalier raus"
    },
    "look": "cavalier_king_charles_spaniel",
-   "version": 2,
+   "version": 3,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -3610,6 +3693,18 @@
      "note": "Conservative estimate: floor(0.75 × 10.45 years, UK population estimate). Not a validated cutoff for an individual."
     }
    },
+   "healthWatch": {
+    "heart": {
+     "sources": [
+      "birkegard_mmvd_2016"
+     ]
+    },
+    "spine": {
+     "sources": [
+      "cornell_ivdd"
+     ]
+    }
+   },
    "sources": [
     "rkc_cavalier_king_charles_spaniel",
     "pdsa_cavalier_king_charles_spaniel",
@@ -3617,7 +3712,9 @@
     "rvc_heat_risk_review",
     "aaha_senior",
     "life_tables_2022",
-    "hall_exertional_2020"
+    "hall_exertional_2020",
+    "birkegard_mmvd_2016",
+    "cornell_ivdd"
    ]
   },
   {
@@ -3633,7 +3730,7 @@
     "de": "Wann mit dem Aussie raus"
    },
    "look": "australian_shepherd",
-   "version": 1,
+   "version": 2,
    "verifiedOn": "2026-12-26",
    "traits": {
     "dailyMinutes": {
@@ -3699,10 +3796,18 @@
      "note": "No specific verified value selected."
     }
    },
+   "healthWatch": {
+    "collapse": {
+     "sources": [
+      "umn_collapse"
+     ]
+    }
+   },
    "sources": [
     "rkc_australian_shepherd",
     "pdsa_australian_shepherd",
-    "rkc_standard_australian_shepherd"
+    "rkc_standard_australian_shepherd",
+    "umn_collapse"
    ]
   },
   {
